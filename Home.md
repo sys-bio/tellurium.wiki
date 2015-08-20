@@ -4,4 +4,5 @@ Tellurium requires the following packages:
 * control package (http://sourceforge.net/projects/python-control/files/?source=navbar)
 * tellurium.py (https://github.com/sys-bio/tellurium)
 * tellurium VERSION.txt must be in Resources/lib/python2.7/tellurium/VERSION.txt
-* simplesbml (https://github.com/sys-bio/simplesbml)
+* libsbml Python bindings
+* simplesbml (https://github.com/sys-bio/simplesbml), requires: libsbml Python bindings
