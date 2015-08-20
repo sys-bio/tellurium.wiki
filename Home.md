@@ -1,6 +1,7 @@
-Building on Mac OS X checklist:
-* symlink to roadrunner pkg
-* symlink to antimony
-* symlink to control package
-* symlink to tellurium.py
-* symlink to VERSION.txt in Resources/lib/python2.7/tellurium/VERSION.txt
+Tellurium requires the following packages:
+* roadrunner (https://github.com/sys-bio/roadrunner)
+* antimony
+* control package (http://sourceforge.net/projects/python-control/files/?source=navbar)
+* tellurium.py (https://github.com/sys-bio/tellurium)
+* tellurium VERSION.txt must be in Resources/lib/python2.7/tellurium/VERSION.txt
+* simplesbml (https://github.com/sys-bio/simplesbml)
