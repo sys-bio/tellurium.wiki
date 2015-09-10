@@ -4,7 +4,6 @@ Tellurium comes with following packages:
 * control package (http://sourceforge.net/projects/python-control/files/?source=navbar)
 * tellurium.py (https://github.com/sys-bio/tellurium/tree/master/tellurium)
 * tePlugins (https://github.com/sys-bio/telPlugins)
-* tellurium VERSION.txt must be in Resources/lib/python2.7/tellurium/VERSION.txt
 * libSBML Python bindings (http://sbml.org/Main_Page)
 * libSEDML Python bindings (https://github.com/fbergmann/libSEDML)
 * pySBOL (https://github.com/SynBioDex/pySBOL)
