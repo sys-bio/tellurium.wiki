@@ -10,4 +10,4 @@ Tellurium comes with following packages:
 * pySBOL (https://github.com/SynBioDex/pySBOL)
 * simplesbml (https://github.com/sys-bio/simplesbml), requires libSBML Python bindings
 * Phrasedml
-* SBML2MATLAB (https://github.com/sys-bio/sbml2matlab)
+* sbml2matlab (https://github.com/sys-bio/sbml2matlab)
