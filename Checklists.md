@@ -3,3 +3,5 @@
 3. Make sure all the customization in [Required Customization](https://github.com/sys-bio/tellurium/wiki/Required-Customization) are made in the release.
 4. Create latest API documentation (see https://github.com/sys-bio/tellurium/tree/master/docs)
 5. Run tellurium tests (? how, which ?)
+6. Update sourceforge files (http://sourceforge.net/projects/pytellurium/)
+7. Update tellurium homepage (http://tellurium.analogmachine.org/), i.e. links, versions, ... (in which repository are these files?)
