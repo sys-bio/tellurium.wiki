@@ -9,6 +9,7 @@ Tellurium comes with following packages (required for building `tellurium`):
 * `bioservices` : Bioservices
 * `matplotlib` 
 * `numpy`
+* `scipy`
 * `pygraphviz`
 * `ipython`
 * `sedml2py`
