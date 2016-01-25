@@ -8,7 +8,12 @@ Tellurium comes with following packages (required for building `tellurium`):
 * `ìpywidgets` : ipython notebook widgets
 * `bioservices` : Bioservices
 * `matplotlib` 
-
+* `numpy`
+* `pygraphviz`
+* `ipython`
+* `sedml2py`
+* `nose` : unit testing framework
+ 
 and the following packages (NOT required for building `tellurium`)
 * `tellurium` : tellurium.py (https://github.com/sys-bio/tellurium/tree/master/tellurium)
 * `tePlugins` : tePlugins (https://github.com/sys-bio/telPlugins)
