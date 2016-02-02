@@ -15,7 +15,7 @@ from __future__ import print_function, division
 * do imports on top of the module not within functions. The function imports can be packaged even if the import requirements are not full-filled. But will fail on run-time run the tests after changes!
 
 ## deprecated methods
-To mark things as deprecated raise a DeprecationWarning and mention when it will be removed.
+To mark things as deprecated raise a DeprecationWarning and mention when it will be removed. This allows people to adapt their code base.
 ```
 def sedml_to_python(inputstring):
     import warnings
