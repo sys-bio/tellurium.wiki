@@ -21,3 +21,5 @@ and the following packages (NOT required for building `tellurium`)
 * `pySBOL` : pySBOL (https://github.com/SynBioDex/pySBOL)
 * `control` : control package (http://sourceforge.net/projects/python-control/files/?source=navbar)
 * `simplesbml` : simpleSBML (https://github.com/sys-bio/simplesbml), requires libSBML Python bindings
+* `matplotlib2tikz` : matplotlib2tikz (https://github.com/nschloe/matplotlib2tikz)
+* `LMFIT` : least-square fitter (https://lmfit.github.io/lmfit-py/)
