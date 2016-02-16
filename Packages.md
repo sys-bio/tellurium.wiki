@@ -11,6 +11,7 @@ Tellurium comes with following packages (required for building `tellurium`):
 * `matplotlib` > 1.4.0
 * `numpy` > 1.9.0 (1.10.0 planned)
 * `scipy`> 1.15.0 (1.17.0 planned)
+* `seaborn` 0.7.0 : (https://stanford.edu/~mwaskom/software/seaborn/)
 * `pygraphviz`
 * `ipython` > 3.0 (4.0 planned)
 * `nose` : unit testing framework
