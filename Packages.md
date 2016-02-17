@@ -5,16 +5,16 @@ Tellurium comes with following packages (required for building `tellurium`):
 * `libsedml` 0.3.0 : libSEDML Python bindings (https://github.com/fbergmann/libSEDML)
 * `phrasedml` 0.5-beta : Phrasedml
 * `sbml2matlab` 1.2.2 : sbml2matlab (https://github.com/sys-bio/sbml2matlab)
-* `jupyter` (for `ìpywidgets`) : ipython notebook widgets
-* `Spyder` 2.3 : Spyder IDE (https://github.com/spyder-ide/spyder)
-* `bioservices` : Bioservices
-* `matplotlib` > 1.4.0
-* `numpy` > 1.9.0 (1.10.0 planned)
-* `scipy`> 1.15.0 (1.17.0 planned)
+* `jupyter` 1.0.0 (for `ìpywidgets`) : ipython notebook widgets
+* `Spyder` 2.3.8 : Spyder IDE (https://github.com/spyder-ide/spyder)
+* `bioservices` 1.4.4 : Bioservices (https://pythonhosted.org/bioservices/)
+* `matplotlib` > 1.5
+* `numpy` > 1.10
+* `scipy`> 1.17.0
 * `seaborn` 0.7.0 : (https://stanford.edu/~mwaskom/software/seaborn/)
-* `pygraphviz`
-* `ipython` > 3.0 (4.0 planned)
-* `nose` : unit testing framework
+* `pygraphviz` 1.3.1: (https://pygraphviz.github.io/)
+* `IPython` > 4.0
+* `nose` > 1.3 : unit testing framework
  
 and the following packages (NOT required for building `tellurium`)
 * `tellurium` : tellurium.py (https://github.com/sys-bio/tellurium/tree/master/tellurium)
