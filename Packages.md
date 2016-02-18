@@ -8,12 +8,12 @@ Tellurium comes with following packages (required for building `tellurium`):
 * `jupyter` 1.0.0 (for `ìpywidgets`) : ipython notebook widgets
 * `Spyder` 2.3.8 : Spyder IDE (https://github.com/spyder-ide/spyder)
 * `bioservices` 1.4.4 : Bioservices (https://pythonhosted.org/bioservices/)
-* `matplotlib` > 1.5
-* `numpy` > 1.10
+* `matplotlib` > 1.5.1
+* `numpy` > 1.10.4
 * `scipy`> 1.17.0
 * `seaborn` 0.7.0 : (https://stanford.edu/~mwaskom/software/seaborn/)
 * `pygraphviz` 1.3.1: (https://pygraphviz.github.io/)
-* `IPython` > 4.0
+* `IPython` > 4.0.3
 * `nose` > 1.3 : unit testing framework
  
 and the following packages (NOT required for building `tellurium`)
