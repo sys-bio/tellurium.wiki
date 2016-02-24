@@ -3,7 +3,7 @@ Tellurium comes with following packages (required for building `tellurium`):
 * `antimony` 2.8.0 : Antimony (http://antimony.sourceforge.net/)
 * `libsbml` 5.12.0 : libSBML Python bindings (http://sbml.org/Main_Page)
 * `libsedml` 0.3.0 : libSEDML Python bindings (https://github.com/fbergmann/libSEDML)
-* `phrasedml` 0.5-beta : Phrasedml
+* `phrasedml` 1.0 : Phrasedml
 * `sbml2matlab` 1.2.2 : sbml2matlab (https://github.com/sys-bio/sbml2matlab)
 * `jupyter` 1.0.0 (for `ìpywidgets`) : ipython notebook widgets
 * `Spyder` 2.3.8 : Spyder IDE (https://github.com/spyder-ide/spyder)
