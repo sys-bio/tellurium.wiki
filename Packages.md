@@ -18,7 +18,7 @@ Tellurium comes with following packages (required for building `tellurium`):
  
 and the following packages (NOT required for building `tellurium`)
 * `tellurium` : tellurium.py (https://github.com/sys-bio/tellurium/tree/master/tellurium)
-* `tePlugins` : tePlugins (https://github.com/sys-bio/telPlugins)
+* `rrplugins` : (https://github.com/sys-bio/rrplugins)
 * `pySBOL` : pySBOL (https://github.com/SynBioDex/pySBOL)
 * `control` : control package (http://sourceforge.net/projects/python-control/files/?source=navbar)
 * `simplesbml` : simpleSBML (https://github.com/sys-bio/simplesbml), requires libSBML Python bindings
