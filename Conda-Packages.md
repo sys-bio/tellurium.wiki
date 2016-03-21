@@ -8,3 +8,4 @@
 * phrasedml
 * bioservices
 * pygraphviz
+* sbol
