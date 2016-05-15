@@ -2,10 +2,10 @@
 * roadrunner
 * antimony
 * libsbml via fbergmann channel
-
-## The following packages are required by tellurium but not available via conda:
 * libsedml
 * phrasedml
-* bioservices
+* bioservices via bioconda
+
+## The following packages are required by tellurium but not available via conda:
 * pygraphviz
 * sbol
