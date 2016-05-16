@@ -15,6 +15,7 @@ Tellurium comes with following packages (required for building `tellurium`):
 * `pygraphviz` 1.3.1: (https://pygraphviz.github.io/)
 * `IPython` > 4.0.3
 * `nose` > 1.3 : unit testing framework
+* `cobraPy` > 4.1.0: (https://opencobra.github.io/cobrapy/)
  
 and the following packages (NOT required for building `tellurium`)
 * `tellurium` : tellurium.py (https://github.com/sys-bio/tellurium/tree/master/tellurium)
