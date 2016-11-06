@@ -13,3 +13,4 @@
 | sbml2matlab |       |       |       |       |       |       |          |            |            | TODO |
 |**Pure Python** |       |       |       |       |       |       |          |            |            |  |
 | simplesbml  |       |       |       |       |       |       |          |            |            | [Run snippet](http://sys-bio.github.io/simplesbml/index.html) |
+| tellurium   |       |       |       |       |       |       |          |            |            | [Unit tests](https://github.com/sys-bio/tellurium/issues/33) |
