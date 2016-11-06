@@ -1,6 +1,8 @@
-| Package     |       |Python2|       |       |Python3|       | Tested on CentOS 5 VM | Tested on Mac OS X 10.10 VM | Tested on Windows 10 VM | Testing Notes |
-| ----------  |-------| ----- | ----- |-------| ----- | ----- | --------------------- | --------------------------- |---|---|
-|             | Win64 | Mac64 | Lin64 | Win64 | Mac64 | Lin64 |                       |                             |||
+# DO NOT BREAK THIS TABLE! YOU BREAK IT YOU FIX IT!
+
+| Package     |       |Python2|       |       |Python3|       | Testing on VM |  |  |  |
+| ----------  |-------| ----- | ----- |-------| ----- | ----- | -------- | ---------- |----------- |---|
+|             | Win64 | Mac64 | Lin64 | Win64 | Mac64 | Lin64 | CentOS 5 | OS X 10.10 | Windows 10 ||
 | roadrunner  |       |       |       |       |       |       |                       |                             |||
 | antimony    |       |       |       |       |       |       |                       |                             |||
 | libsbml     |       |       |       |       |       |       |                       |                             |||
