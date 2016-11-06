@@ -5,7 +5,7 @@
 |             | Win64 | Mac64 | Lin64 | Win64 | Mac64 | Lin64 | CentOS 5 | OS X 10.10 | Windows 10 | Testing Notes |
 | roadrunner  |       |       |       |       |       |       |          |            |            | roadrunner.runTests() |
 | antimony    |       |       |       |       |       |       |          |            |            | See if it imports |
-| libsbml     |       |       |       |       |       |       |                       |                             |||
-| libsed-ml   |       |       |       |       |       |       |                       |                             |||
-| phrasedml   |       |       |       |       |       |       |                       |                             |||
-| libcombine  |       |       |       |       |       |       |                       |                             |||
+| libsbml     |       |       |       |       |       |       |          |            |            | See if it imports |
+| libsed-ml   |       |       |       |       |       |       |          |            |            | See if it imports |
+| phrasedml   |       |       |       |       |       |       |          |            |            | See if it imports |
+| libcombine  |       |       |       |       |       |       |          |            |            | See if it imports |
