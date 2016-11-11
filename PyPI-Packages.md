@@ -1,5 +1,18 @@
 # DO NOT BREAK THIS TABLE! YOU BREAK IT YOU FIX IT!
 
+<table>
+  <tr>
+    <td>Package</td>
+    <td colspan="3">Python2</td>
+    <td colspan="3">Python3</td>
+    <td colspan="3">Testing on VMs</td>
+  </tr>
+  <tr>
+    <td> Win64 </td><td> Mac64 </td><td> Lin64 </td><td> Win64 </td><td> Mac64 </td><td> Lin64 </td><td> CentOS 5 </td><td> OS X 10.10 </td><td> Windows 10 </td><td> Testing Notes </td>
+  </tr>
+</table>
+
+
 | Package     |       |Python2|       |       |Python3|       | Testing  | on | VMs |  |
 | ----------  |-------| ----- | ----- |-------| ----- | ----- | -------- | ---------- |----------- |---|
 |             | Win64 | Mac64 | Lin64 | Win64 | Mac64 | Lin64 | CentOS 5 | OS X 10.10 | Windows 10 | Testing Notes |
