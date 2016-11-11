@@ -23,19 +23,3 @@
   <tr><td> simplesbml  </td><td>       </td><td>       </td><td>       </td><td>       </td><td>       </td><td>       </td><td>          </td><td>            </td><td>            </td><td></td><td> [Run snippet](http://sys-bio.github.io/simplesbml/index.html) </td></tr>
   <tr><td> tellurium   </td><td>       </td><td>       </td><td>       </td><td>       </td><td>       </td><td>       </td><td>          </td><td>            </td><td>            </td><td></td><td> [Unit tests](https://github.com/sys-bio/tellurium/issues/33) </td></tr>
 </table>
-
-
-| Package     |       |Python2|       |       |Python3|       | Testing  | on | VMs |  |
-| ----------  |-------| ----- | ----- |-------| ----- | ----- | -------- | ---------- |----------- |---|
-|             | Win64 | Mac64 | Lin64 | Win64 | Mac64 | Lin64 | CentOS 5 | OS X 10.10 | Windows 10 | Testing Notes |
-|**Bin-Whl**  |       |       |       |       |       |       |          |            |            |  |
-| roadrunner  |       |       |       |       |       |       |          |            |            | roadrunner.runTests() |
-| antimony    |       |       |       |       |       |       |          |            |            | See if it imports |
-| libsbml     |       |       |       |       |       |       |          |            |            | See if it imports |
-| libsed-ml   |       |       |       |       |       |       |          |            |            | See if it imports |
-| phrasedml   |       |       |       |       |       |       |          |            |            | See if it imports |
-| libcombine  |       |       |       |       |       |       |          |            |            | See if it imports |
-| sbml2matlab |       |       |       |       |       |       |          |            |            | TODO |
-|**Src-Whl**  |       |       |       |       |       |       |          |            |            |  |
-| simplesbml  |       |       |       |       |       |       |          |            |            | [Run snippet](http://sys-bio.github.io/simplesbml/index.html) |
-| tellurium   |       |       |       |       |       |       |          |            |            | [Unit tests](https://github.com/sys-bio/tellurium/issues/33) |
