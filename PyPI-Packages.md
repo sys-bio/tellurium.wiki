@@ -2,13 +2,14 @@
 
 <table>
   <tr>
-    <td>Package</td>
-    <td colspan="4">Python2</td>
-    <td colspan="3">Python3</td>
-    <td colspan="3">Testing on VMs</td>
+    <th>Package</th>
+    <th colspan="4">Python2</th>
+    <th colspan="3">Python3</th>
+    <th colspan="3">Testing on VMs</th>
+    <th>Testing Notes</th>
   </tr>
   <tr>
-    <td></td><td> Win64 </td><td> Mac64 </td><td> Lin64m </td><td> Lin64mu </td><td> Win64 </td><td> Mac64 </td><td> Lin64m </td><td> CentOS 5 </td><td> OS X 10.10 </td><td> Windows 10 </td><td> Testing Notes </td>
+    <td></td><td> Win64 </td><td> Mac64 </td><td> Lin64m </td><td> Lin64mu </td><td> Win64 </td><td> Mac64 </td><td> Lin64m </td><td> CentOS 5 </td><td> OS X 10.10 </td><td> Windows 10 </td><td>  </td>
   </tr>
   <tr><td><b>Bin-Whl</b>  </td><td>       </td><td>       </td><td>       </td><td>       </td><td>       </td><td>       </td><td>          </td><td>            </td><td>            </td><td>  </td></tr>
   <tr><td> roadrunner  </td><td>       </td><td>       </td><td>       </td><td>       </td><td>       </td><td>       </td><td>          </td><td>            </td><td>            </td><td></td><td> roadrunner.runTests() </td></tr>
