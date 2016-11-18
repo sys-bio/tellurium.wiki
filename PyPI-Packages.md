@@ -3,7 +3,7 @@
 <table>
   <tr>
     <th>Package</th>
-    <th colspan="4">Python2</th>
+    <th colspan="5">Python2</th>
     <th colspan="3">Python3</th>
     <th colspan="3">Testing on VMs</th>
     <th>Testing Notes</th>
