@@ -1,5 +1,3 @@
-# DO NOT BREAK THIS TABLE! YOU BREAK IT YOU FIX IT!
-
 <table>
   <tr>
     <th>Package</th>
