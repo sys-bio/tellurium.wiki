@@ -9,7 +9,7 @@
     <th>Testing Notes</th>
   </tr>
   <tr>
-    <td></td><td> Win64m </td><td> Win32m </td><td> Mac64 </td><td> Lin64m </td><td> Lin64mu </td><td> Win64 </td><td> Mac64 </td><td> Lin64m </td><td> CentOS 5 </td><td> OS X 10.10 </td><td> Windows 10 </td><td>  </td>
+    <td></td><td> Win64m </td><td> Win32m </td><td> Mac64m </td><td> Lin64m </td><td> Lin64mu </td><td> Win64m </td><td> Mac64m </td><td> Lin64m </td><td> CentOS 5 </td><td> OS X 10.10 </td><td> Windows 10 </td><td>  </td>
   </tr>
   <tr><td><b>Bin-Whl</b>  </td><td>       </td><td>       </td><td>       </td><td>       </td><td>       </td><td>       </td><td>          </td><td>            </td><td>            </td><td>  </td></tr>
   <tr><td> roadrunner  </td><td>       </td><td>       </td><td>       </td><td>       </td><td>       </td><td>       </td><td>          </td><td>            </td><td>            </td><td></td><td> roadrunner.runTests() </td></tr>
