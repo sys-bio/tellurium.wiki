@@ -20,5 +20,5 @@
   <tr><td><b>Src-Whl</b>  </td><td>       </td><td>       </td><td>       </td><td>       </td><td>       </td><td>       </td><td>          </td><td>            </td><td>            </td><td>  </td></tr>
   <tr><td> simplesbml  </td><td>       </td><td>       </td><td>       </td><td>       </td><td>       </td><td>       </td><td>          </td><td>            </td><td>            </td><td></td><td> [Run snippet](http://sys-bio.github.io/simplesbml/index.html) </td></tr>
   <tr><td> tellurium   </td><td>       </td><td>       </td><td>       </td><td>       </td><td>       </td><td>       </td><td>          </td><td>            </td><td>            </td><td></td><td> [Unit tests](https://github.com/sys-bio/tellurium/issues/33) </td></tr>
-  <tr><td> rrplugins  </td><td>  </td><td>  </td><td>  </td><td>  </td><td>  </td><td>  </td><td>  </td><td>  </td><td>  </td><td></td><td> </td></tr>
+  <tr><td> rrplugins  </td><td colspan="8">  </td><td></td><td> </td></tr>
 </table>
