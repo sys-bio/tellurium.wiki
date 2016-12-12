@@ -11,7 +11,7 @@
   </tr>
   <tr><td><b>Bin-Whl</b>  </td><td>       </td><td>       </td><td>       </td><td>       </td><td>       </td><td>       </td><td>          </td><td>            </td><td>            </td><td>  </td></tr>
   <tr><td> roadrunner  </td><td> X </td><td>  </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X     </td><td> X </td><td>  </td><td></td><td> roadrunner.runTests() </td></tr>
-  <tr><td> antimony    </td><td>       </td><td>       </td><td>       </td><td>       </td><td>       </td><td>       </td><td>          </td><td>            </td><td>            </td><td></td><td> See if it imports </td></tr>
+  <tr><td> antimony    </td><td> X </td><td>  </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X </td><td>            </td><td>            </td><td></td><td> See if it imports </td></tr>
   <tr><td> libsbml     </td><td>       </td><td>       </td><td>       </td><td>       </td><td>       </td><td>       </td><td>          </td><td>            </td><td>            </td><td></td><td> See if it imports </td></tr>
   <tr><td> libsed-ml   </td><td>       </td><td>       </td><td>       </td><td>       </td><td>       </td><td>       </td><td>          </td><td>            </td><td>            </td><td></td><td> See if it imports </td></tr>
   <tr><td> phrasedml   </td><td>       </td><td>       </td><td>       </td><td>       </td><td>       </td><td>       </td><td>          </td><td>            </td><td>            </td><td></td><td> See if it imports </td></tr>
