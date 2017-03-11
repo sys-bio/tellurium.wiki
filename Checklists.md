@@ -6,5 +6,6 @@
 5. Create API documentation (see https://github.com/sys-bio/tellurium/tree/master/docs)
 6. Run tests on the packaged version (see https://github.com/sys-bio/tellurium/blob/master/tellurium/tests/)
 7. Make a github release with `source code`, `Tellurium-*.exe` and `Tellurium-*.dmg` and tag the release with version number.
-8. Update sourceforge files (see http://sourceforge.net/projects/pytellurium/)
-9. Update tellurium homepage (http://tellurium.analogmachine.org/), i.e. links, versions, ... (in which repository are these files?)
+8. Update SourceForge files (see http://sourceforge.net/projects/pytellurium/)
+9. Update README links to binaries
+10. Update tellurium homepage (http://tellurium.analogmachine.org/), i.e. links, versions, etc.
