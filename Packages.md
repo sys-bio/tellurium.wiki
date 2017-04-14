@@ -25,3 +25,4 @@ and the following packages (NOT required for building `tellurium`)
 * `matplotlib2tikz` : matplotlib2tikz (https://github.com/nschloe/matplotlib2tikz)
 * `LMFIT` : least-square fitter (https://lmfit.github.io/lmfit-py/)
 * `cobraPy` > 4.1.0: (https://opencobra.github.io/cobrapy/)
+* `PySCeS` >= 0.9.3
