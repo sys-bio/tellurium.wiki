@@ -1,3 +1,9 @@
+## git settings
+For consistent line settings set
+```
+git config --global core.autocrlf true
+```
+
 ## coding guidelines
 * all classes are new style classes, i.e. subclass of object 
 ```
