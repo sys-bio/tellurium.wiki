@@ -1,5 +1,11 @@
+# Using Apache Livy with Tellurium
+
+Livy is a RESTful interface for Spark. It be used to communicate with clusters without requiring Spark to be installed on the user's machine, which is our main use-case for it. There are some caveats, for example Livy crashes when running tasks in Tellurium. It's not clear if this is a bug in Livy or Tellurium at this point.
+
+The instructions below were provided by @ShaikAsifullah.
+
 ## Where is Livy Server currently running?
-Contact Kyle or Shaik to get details regarding the current deployment.
+Contact Kyle or Shaik to get details regarding the current deployment. The examples below use a dummy IP.
 
 ## Where is it located in the master node?
 LivyHome is at /home/shaik/Downloads/livy-server-0.3.0
