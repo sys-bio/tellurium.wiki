@@ -5,24 +5,24 @@ Contact Kyle or Shaik to get details regarding the current deployment.
 LivyHome is at /home/shaik/Downloads/livy-server-0.3.0
 
 ## How to start/stop the Livy Server?
-$LIVY_HOME/bin/livy-server start à Starts the Livy Server $LIVY_HOME/bin/livy-server stop à Stops the Livy Server
+`$LIVY_HOME/bin/livy-server start` starts the Livy Server and `$LIVY_HOME/bin/livy-server stop` Stops the Livy Server
 
-##W hat Configurations does Livy need to connect to spark?
-In $LIVY_HOME/conf/livy-env.sh we have SPARK_HOME provided. In $LIVY_HOME/conf/livy.conf we can configure port and host and deploy mode.
+##What Configurations does Livy need to connect to spark?
+In `$LIVY_HOME/conf/livy-env.sh` we have SPARK_HOME provided. In `$LIVY_HOME/conf/livy.conf` we can configure port and host and deploy mode.
 
 ## What is the current problem with Livy?
-In the logs ($LIVY_HOME/logs/livy-shaik-server.out) it says 17/08/06 03:35:56 INFO ContextLauncher: 17/08/06 03:35:56 ERROR PythonInterpreter: Process has died with 1
+In the logs `$LIVY_HOME/logs/livy-shaik-server.out` it says `17/08/06 03:35:56 INFO ContextLauncher: 17/08/06 03:35:56 ERROR PythonInterpreter: Process has died with 1`
 
 ## How can we communicate with Livy?
 
 Well, it’s still not easy and user-friendly regarding the communication protocol so as to run spark jobs on our cluster. Here is how the basic things work
 
 1. In order to run Pyspark job, using Livy – we need to create a session first and below is how it can get created
-curl -X POST --data '{"kind": "pyspark"}' -H "Content-Type: application/json" http://192.168.1.1:5555/sessions
-2. Find the session id that just got created. You can find it using this -- curl http://192.168.1.1:5555/sessions/
+`curl -X POST --data '{"kind": "pyspark"}' -H "Content-Type: application/json" http://192.168.1.1:5555/sessions`
+2. Find the session id that just got created. You can find it using this -- `curl http://192.168.1.1:5555/sessions/`
 3. For the first time, it would give the session-ID as 0 and it increases by 1 every time a new session is created
 4. Say, we just want to calculate the value of 1+1, this is how it can be done in Livy (assuming session-ID is 0)
-curl http://192.168.1.1:5555/sessions/0/statements -X POST -H 'Content-Type: application/json' -d '{"code":"1 + 1"}'
+`curl http://192.168.1.1:5555/sessions/0/statements -X POST -H 'Content-Type: application/json' -d '{"code":"1 + 1"}'`
 
 ## Can we prettify the whole thing and make it more user-friendly using some wrapper?
 
@@ -39,7 +39,7 @@ Wrapper (without Livy)
 The client has to write a normal script as he would write in normal Zeppelin node with just one minor change
 For every additional file that he wants to ship to cluster, he has to append the filename with “file:” See this example.
 In the example above, since we need to ship the SBML file (line 5) too, we mentioned it as SBML = "file:huang-ferrell-96.xml"
-￼￼￼￼￼￼￼￼￼￼￼￼
+
 **Component-2**
 
 The SBML/antimony file that we need to send
