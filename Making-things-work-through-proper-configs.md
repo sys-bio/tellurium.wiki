@@ -1,31 +1,31 @@
-Setting up Spark in Cluster Mode
+## Setting up Spark in Cluster Mode
 1. Download Apache Spark from https://spark.apache.org/downloads.html
 2. Extract the file downloaded.
 3. Inside Apache Spark folder, within the conf directory there are templates available for the configurations to run Spark
 4. Below are the main things that needs to get changed
 
 First JAVA_HOME is must. Scala is optional but to run spark it needs JVM and JVM_HOME is the best place for it to find required things.
-export JAVA_HOME=/home/shaik/src/jdk1.8.0_131
+`export JAVA_HOME=/home/shaik/src/jdk1.8.0_131`
 
 Spark Worker Cores allows you to determine the number of cores you want to allocate for Spark programs. Say your machine is of N cores (lscpu command) it is better to have at max N-2 Cores allocated for Spark Worker Cores
-export SPARK_WORKER_CORES=10
+`export SPARK_WORKER_CORES=10`
 
 Spark Local IP is just to identify itself in the cluster. Be aware of /etc/hosts file which is very useful for machines to communicate to each other.
-export SPARK_LOCAL_IP=127.0.0.1
+`export SPARK_LOCAL_IP=127.0.0.1`
 
 The port on which Spark Master UI needs to run.
-export SPARK_MASTER_PORT=8000
+`export SPARK_MASTER_PORT=8000`
 
 HOST of the Spark master
-export SPARK_MASTER_HOST=127.0.0.1
+`export SPARK_MASTER_HOST=127.0.0.1`
 
 SPARK_MASTER_PORT / SPARK_MASTER_WEBUI_PORT, to use non-default ports for the master
-export SPARK_MASTER_WEBUI_PORT=8888
+`export SPARK_MASTER_WEBUI_PORT=8888`
 
 This tells livy regarding the available spark master so as to submit the jobs to the spark cluster
-export LIVY_SPARK_MASTER=spark://127.0.0.1:8000
+`export LIVY_SPARK_MASTER=spark://127.0.0.1:8000`
 
 This is for Zeppelin to use livy (%livy.pyspark). Livy server is running on the node:port mentioned in the value
-export ZEPPELIN_LIVY_URL=http://127.0.0.1:5000
+`export ZEPPELIN_LIVY_URL=http://127.0.0.1:5000`
 
 
