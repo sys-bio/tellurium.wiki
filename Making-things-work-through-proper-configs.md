@@ -28,10 +28,15 @@ This tells livy regarding the available spark master so as to submit the jobs to
 This is for Zeppelin to use livy (%livy.pyspark). Livy server is running on the node:port mentioned in the value
 `export ZEPPELIN_LIVY_URL=http://127.0.0.1:5000`
 
+### Master & Slave
+
 Since, we are not using yarn based cluster, we need to tell to master who are all slaves. (A master node can be slave as well, Master node can also spawn threads on its own machine to perform computations)
 
 1. Create a file named just `slaves` with no extensions
 2. Add list of nodes (IPs) you want it to be part of spark cluster
 
+Talk Less Do More
+
+In order to reduce the verbosity of logs, we can modify `log4j.properties` file (again under conf). The line that needs to be changed is `log4j.rootCategory=INFO, console` to `log4j.rootCategory=ERROR, console`
 
 
