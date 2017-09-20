@@ -1,0 +1,2 @@
+# Which SBML packages are supported?
+* Due to [an issue in libSEDML](https://github.com/fbergmann/libSEDML/issues/44), we currently build with `LIBSBML_USE_LEGACY_MATH`. This precludes the Arrays, Multi, and Spatial packages. All other packages are available.
