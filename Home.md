@@ -7,4 +7,4 @@ Following information are available:<br>
 [Checklists](https://github.com/sys-bio/tellurium/wiki/Checklists)<br>
 [Packages](https://github.com/sys-bio/tellurium/wiki/Packages)<br>
 [Required Customization](https://github.com/sys-bio/tellurium/wiki/Required-Customization)
-[FAQ]
+[FAQ](https://github.com/sys-bio/tellurium/wiki/FAQ)
