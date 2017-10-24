@@ -1,5 +1,5 @@
 # Can notebooks saved with the Tellurium notebook viewer be viewed with Jupyter?
-* The Tellurium notebook viewer supports special features such as [inline OMEX](http://tellurium.readthedocs.io/en/latest/notebooks.html#combine-inline-omex) cells. These notebooks cannot be read by Jupyter. However, the Tellurium notebook viewer supports exporting to regular Jupyter notebooks.
+* The Tellurium notebook viewer supports special features such as [inline OMEX](http://tellurium.readthedocs.io/en/latest/notebooks.html#combine-inline-omex) cells. These notebooks cannot be read by Jupyter.
 
 # Are the Tellurium packages signed?
 * The PyPI packages are signed with Kyle Medley's GPG key: `9BE0E97B`
