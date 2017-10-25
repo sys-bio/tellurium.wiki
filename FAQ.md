@@ -1,3 +1,10 @@
+# On Mac, after downloading Tellurium, I can't open it because it is from an unidentified developer.
+* Apple requires all developers to pay $100/year for an account, which is not a cost we can currently justify. You can bypass this message as follows:
+* Quit out of System Preferences
+* Open the Terminal app from the /Applications/Utilities/ folder and then enter the following command syntax:
+sudo spctl --master-disable
+* Hit return and authenticate with an admin password
+
 # Does Tellurium support constraint-based modeling?
 * Tellurium does not have built-in support for constraint-based modeling *per se*. However, [cobrapy](https://github.com/opencobra/cobrapy) is a Python package which does support constraint-based modeling and can be installed in Tellurium via:
 ```python
