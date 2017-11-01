@@ -7,7 +7,12 @@ sudo spctl --master-disable
   * Hit return and authenticate with an admin password
 
 # Does Tellurium support constraint-based modeling?
-* Tellurium does not have built-in support for constraint-based modeling *per se*. However, [cobrapy](https://github.com/opencobra/cobrapy) is a Python package which does support constraint-based modeling and can be installed in Tellurium via:
+* Tellurium does not have built-in support for constraint-based modeling *per se*. However, [cobrapy](https://github.com/opencobra/cobrapy) is a Python package which does support constraint-based modeling.
+```
+import cobra
+```
+
+If cobrapy isn't already installed, it can be installed in Tellurium via:
 ```python
 import tellurium as te
 te.installPackage('cobra')
