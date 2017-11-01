@@ -12,7 +12,7 @@ sudo spctl --master-disable
 import cobra
 ```
 
-If cobrapy isn't already installed, it can be installed in Tellurium via:
+Spyder IDE version of Tellurium comes with cobrapy by default. If cobrapy isn't already installed, it can be installed in Tellurium via:
 ```python
 import tellurium as te
 te.installPackage('cobra')
