@@ -1,3 +1,9 @@
+# After installing Tellurium notebook a second time, I get a message saying "The Tellurium Python kernel failed to start. It may be missing or non-functional. Your Tellurium installation may be corrupt"
+* Please wipe out or move your app data directory:
+  * On Windows, it is `C:\Users\<username>\AppData\Roaming\Tellurium` (or something similar).
+  * On Mac, it is `~/Library/Application Support/Tellurium` (please note the space, which needs to be escaped if using the shell)
+  * On Linux, it is `~/.config/Tellurium`
+
 # On Mac, after downloading Tellurium, I can't open it because it is from an unidentified developer.
 ![Mac OS X Gatekeeper Screenshot](https://raw.githubusercontent.com/wiki/sys-bio/tellurium/img/osx-gk.png)
 * Apple requires all developers to pay $100/year for an account, which is not a cost we can currently justify. You can bypass this message as follows:
