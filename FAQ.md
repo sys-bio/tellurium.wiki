@@ -1,3 +1,6 @@
+# I can't import libsbml, libsedml, or libcombine in Tellurium.
+These packages are available under the names `tesbml`, `tesedml`, and `tecombine` so as not to conflict with the official packages.
+
 # After installing Tellurium notebook a second time, I get a message saying "The Tellurium Python kernel failed to start. It may be missing or non-functional. Your Tellurium installation may be corrupt"
 * Please wipe out or move your app data directory:
   * On Windows, it is `C:\Users\<username>\AppData\Roaming\Tellurium` (or something similar).
