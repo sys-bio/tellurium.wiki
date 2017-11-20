@@ -16,16 +16,20 @@ sudo spctl --master-disable
   * Hit return and authenticate with an admin password
 
 # Does Tellurium support constraint-based modeling?
-* Tellurium does not have built-in support for constraint-based modeling *per se*. However, [cobrapy](https://github.com/opencobra/cobrapy) is a Python package which does support constraint-based modeling.
-```python
-import cobra
-```
 
-Spyder IDE version of Tellurium comes with cobrapy by default. If cobrapy isn't already installed, it can be installed in Tellurium via:
+* Tellurium does not have built-in support for constraint-based modeling *per se*. However, [cobrapy](https://github.com/opencobra/cobrapy) is a Python package which does support constraint-based modeling. It can be installed in Tellurium by running the following Python code:
+
 ```python
 import tellurium as te
 te.installPackage('cobra')
 ```
+
+After installing `cobra`, you can import it like so:
+
+```python
+import cobra
+```
+
 
 # Can notebooks saved with the Tellurium notebook viewer be viewed with Jupyter?
 * The Tellurium notebook viewer supports special features such as [inline OMEX](http://tellurium.readthedocs.io/en/latest/notebooks.html#combine-inline-omex) cells. These notebooks cannot be read by Jupyter.
