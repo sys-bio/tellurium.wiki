@@ -9,10 +9,9 @@
 
 # On Mac, after downloading Tellurium, I can't open it because it is from an unidentified developer.
 ![Mac OS X Gatekeeper Screenshot](https://raw.githubusercontent.com/wiki/sys-bio/tellurium/img/osx-gk.png)
-* Apple requires all developers to pay $100/year for an account, which is not a cost we can currently justify. You can bypass this message as follows:
-  * Quit out of System Preferences
-  * Open the Terminal app from the /Applications/Utilities/ folder and then enter the following command syntax:
-sudo spctl --master-disable
+* Apple requires all developers to pay $100/year for an account. This poses a problem for academic free/open-source software, which is typically maintained on a *pro bono* basis. You can bypass this message as follows:
+  * Open the Terminal app from the /Applications/Utilities/ folder and then enter the following command:
+`sudo spctl --master-disable`
   * Hit return and authenticate with an admin password
 
 # Does Tellurium support constraint-based modeling?
