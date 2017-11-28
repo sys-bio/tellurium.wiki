@@ -11,7 +11,7 @@
 ![Mac OS X Gatekeeper Screenshot](https://raw.githubusercontent.com/wiki/sys-bio/tellurium/img/osx-gk.png)
 * Apple requires all developers to pay $100/year for an account. This poses a problem for academic free/open-source software, which is typically maintained on a *pro bono* basis. You can bypass this message as follows:
   * Open the Terminal app from the /Applications/Utilities/ folder and then enter the following command:
-`sudo spctl --master-disable`
+    * `sudo spctl --master-disable`
   * Hit return and authenticate with an admin password
 
 # Does Tellurium support constraint-based modeling?
