@@ -35,7 +35,13 @@ import cobra
 * The Tellurium notebook viewer supports special features such as [inline OMEX](http://tellurium.readthedocs.io/en/latest/walkthrough.html#combine-archive-cells) cells. These notebooks cannot be read by Jupyter. The Tellurium notebook viewer can [export notebooks to a Jupyter-compatible format](http://tellurium.readthedocs.io/en/latest/walkthrough.html#exporting-to-jupyter).
 
 # Are the Tellurium packages signed?
-* The PyPI packages are signed with Kyle Medley's GPG key: `9BE0E97B`
+
+* PyPI packages and Linux notebook releases are signed with Kyle Medley's GPG key: `9BE0E97B`
 
 # Which SBML packages are supported?
+
 * Due to [an issue in libSEDML](https://github.com/fbergmann/libSEDML/issues/44), we currently build libSBML with legacy math. This precludes the Arrays, Multi, and Spatial packages. All other packages are available.
+
+# I have a problem with the Tellurium notebook viewer not covered here. What should I do?
+
+* You can find more [troubleshooting information for the notebook viewer here.](http://tellurium.readthedocs.io/en/latest/walkthrough.html#notebook-troubleshooting)
