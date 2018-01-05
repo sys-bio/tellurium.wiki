@@ -14,6 +14,10 @@
     * `sudo spctl --master-disable`
   * Hit return and authenticate with an admin password
 
+# Does the Tellurium installation make any changes to my Python installation?
+
+* The Notebook and IDE frontends are designed to not interfere with any pre-existing Python installations. They each install a private Python environment on your storage drive. The pip packages install into your Python site-packages directory, like all pip packages.
+
 # Does Tellurium support constraint-based modeling?
 
 * Tellurium does not have built-in support for constraint-based modeling *per se*. However, [cobrapy](https://github.com/opencobra/cobrapy) is a Python package which does support constraint-based modeling. It can be installed in Tellurium by running the following Python code:
