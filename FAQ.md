@@ -49,3 +49,7 @@ import cobra
 # I have a problem with the Tellurium notebook viewer not covered here. What should I do?
 
 * You can find more [troubleshooting information for the notebook viewer here.](http://tellurium.readthedocs.io/en/latest/walkthrough.html#notebook-troubleshooting)
+
+# I am a Mac user and I want Tellurium Spyder but it's not supported anymore!
+
+* Currently, Mac OS X version of Tellurium Spyder is under legacy support only since Tellurium 1.3.5. However, you can configure your Python distribution to enjoy similar experience. First, we suggest you to install Python 2.7 or 3.6 version of [anaconda](https://www.anaconda.com/download/). Next, simply run `pip install tellurium` (might have to search of the path anaconda is installed and run `<path to anaconda>/bin/pip install tellurium`). Now you have run Spyder from anaconda and use tellurium and other packages that come with it.
