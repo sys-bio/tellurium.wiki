@@ -54,6 +54,6 @@ The windows version of Tellurium comes bundled with cobrapy already.
 
 * Currently, we only provide legacy support for Tellurium Spyder on Mac OS X. From Tellurium version 1.3.5 and onwards, no new binaries will be built and distributed. However, you can still configure your Python distribution to enjoy similar experience. First, we suggest you install Python 2.7 or 3.6 version of [anaconda](https://www.anaconda.com/download/). Next, simply run `pip install tellurium` or `<path to anaconda installation>/bin/pip install tellurium` if the terminal complains about not being able to find `pip`. Now run Spyder that comes with anaconda and use tellurium to model, analyze, and simulate!
 
-# A number of the simulation examples in the textbook "Systems Biology: Introduction to Pathway Modeling" no longer appears to work? What can I do?
+# A number of the simulation examples in the textbook "Systems Biology: Introduction to Pathway Modeling" no longer appear to work? What can I do?
 
 * There have been a number of API changes since the book's publication and this is what is causing the model scripts to fail. At present there are two options to fix this: 1) Install an older version of Tellurium that is compatible, eg 1.2 (https://sourceforge.net/projects/pytellurium/files/Tellurium-1.2/). 2) Wait for a new edition of the book in 2018, this will be compatible with the latest Tellurium edition. 
