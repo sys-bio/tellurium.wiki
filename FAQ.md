@@ -14,6 +14,16 @@
     * `sudo spctl --master-disable`
   * Hit return and authenticate with an admin password
 
+# How do I uninstall Tellurium notebook?
+
+* On Mac, simply drag the Tellurium icon from your Applications folder to the trash.
+* On Windows, go to Control Panel, then Add / Remove Programs, then select Tellurium and click "Uninstall."
+* On Linux, use the package manager to remove the package: `sudo dnf remove Tellurium` (Red Hat) or `sudo apt-get remove Tellurium` (Debian).
+* **In all cases** this will still leave Tellurium's Python installation on your system, which must be manually removed.
+  * On Mac, delete the directory `~/Library/Application Support/Tellurium`
+  * On Windows, delete the directory `C:\Users\<username>\AppData\Roaming\Tellurium` (the directory may be different if you have a non-standard system configuration)
+  * On Linux, delete the directory `~/.config/Tellurium`
+
 # Does the Tellurium installation make any changes to my Python installation?
 
 * The Notebook and IDE frontends are designed to not interfere with any pre-existing Python installations. They each install a private Python environment on your storage drive. The pip packages install into your Python site-packages directory, like all pip packages.
