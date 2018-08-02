@@ -6,7 +6,7 @@ Tellurium comes with following packages (required for building `tellurium`):
 * `phrasedml` 1.0.3 : Phrasedml
 * `sbml2matlab` 1.2.2 : sbml2matlab (https://github.com/sys-bio/sbml2matlab)
 * `jupyter` > 1.0.0 (for `ìpywidgets`) : ipython notebook widgets
-* `Spyder` 2.3.8 : Spyder IDE (https://github.com/spyder-ide/spyder)
+* `Spyder` 2.3.8 : [Spyder IDE](https://www.spyder-ide.org/) (https://www.spyder-ide.org/)
 * `bioservices` > 1.4.5 : Bioservices (https://pythonhosted.org/bioservices/)
 * `matplotlib` > 1.5.1
 * `numpy` > 1.10.4
