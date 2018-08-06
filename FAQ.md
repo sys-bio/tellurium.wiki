@@ -80,7 +80,11 @@ conda install pyopengl
 
 # I have a problem with the Tellurium notebook viewer not covered here. What should I do?
 
-* You can find more [troubleshooting information for the notebook viewer here.](http://tellurium.readthedocs.io/en/latest/walkthrough.html#notebook-troubleshooting)
+* You can find more [troubleshooting information for the notebook viewer here.](https://tellurium.readthedocs.io/en/latest/walkthrough.html#notebook-troubleshooting)
+
+# I have a problem with the Tellurium Spyder IDE not covered here. What should I do?
+
+* You can find more [troubleshooting information for the Tellurium Spyder here.](https://tellurium.readthedocs.io/en/latest/walkthrough.html#tellurium-spyder-troubleshooting)
 
 # I am a Mac user and I want Tellurium Spyder but it's not supported anymore!
 
