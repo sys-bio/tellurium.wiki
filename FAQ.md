@@ -58,13 +58,16 @@ pip install tellurium
 ```
 which will install tellurium as a package. 
 
-* Anaconda comes with Spyder IDE. To run it, open `Anaconda Navigator` and launch Spyder IDE. To know more about `Anaconda Navigator`, refer to [Getting started with Navigator](https://docs.anaconda.com/anaconda/navigator/getting-started) and [Anaconda Navigator](https://docs.anaconda.com/anaconda/navigator/). You may also launch Spyder IDE by running `spyder` in `Anaconda Prompt` or a Terminal window. If you have issue opening Spyder IDE, check .
+* Anaconda comes with Spyder IDE. To run it, open `Anaconda Navigator` and launch Spyder IDE. To know more about `Anaconda Navigator`, refer to [Getting started with Navigator](https://docs.anaconda.com/anaconda/navigator/getting-started) and [Anaconda Navigator](https://docs.anaconda.com/anaconda/navigator/). You may also launch Spyder IDE by running `spyder` in `Anaconda Prompt` or a Terminal window. If you have issue opening Spyder IDE, check [this](#i-tried-to-use-tellurium-on-anaconda-but-spyder-ide-crashes-with-segmentation-fault-core-dumped).
 
 * That's it! Now you should be able to use Tellurium and assorted packages on Anaconda.
 
 # I tried to use Tellurium on Anaconda, but Spyder IDE crashes with `Segmentation fault (core dumped)`!
 
-
+* Try installing `pyopengl` on Anaconda by running following command:
+```
+conda install pyopengl
+```
 
 # Are the Tellurium packages signed?
 
