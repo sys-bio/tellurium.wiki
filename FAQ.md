@@ -50,7 +50,7 @@ The windows version of Tellurium comes bundled with cobrapy already.
 
 # I would like to use Tellurium on Anaconda. What should I do?
 
-* Installing Tellurium on [Anaconda](https://www.anaconda.com/) is quite simple. First, install Anaconda for [Windows, Mac OS X, or Linux](https://www.anaconda.com/download/). Installation instructions are available for [Windows](https://docs.anaconda.com/anaconda/install/windows), [Mac OS X](https://docs.anaconda.com/anaconda/install/mac-os), and [Linux](https://docs.anaconda.com/anaconda/install/linux). **If you are using Mac OS X or Linux, make sure to say `yes` to `Do you wish the installer to prepend the Anaconda install location to PATH` when asked.** 
+* Installing Tellurium on [Anaconda](https://www.anaconda.com/) is quite simple. First, install Anaconda for [Windows, Mac OS X, or Linux](https://www.anaconda.com/download/). Installation instructions are available for [Windows](https://docs.anaconda.com/anaconda/install/windows), [Mac OS X](https://docs.anaconda.com/anaconda/install/mac-os), and [Linux](https://docs.anaconda.com/anaconda/install/linux). **If you are using Mac OS X or Linux, make sure to enter `yes` to `Do you wish the installer to prepend the Anaconda install location to PATH?` if asked.** 
 
 * Once Anaconda is installed, open `Anaconda Prompt` (Windows) or a Terminal window (Mac OS X, Linux) and run the following command:
 ```
