@@ -52,13 +52,19 @@ The windows version of Tellurium comes bundled with cobrapy already.
 
 * Installing Tellurium on [Anaconda](https://www.anaconda.com/) is quite simple. First, install Anaconda for [Windows, Mac OS X, or Linux](https://www.anaconda.com/download/). Installation instructions are available for [Windows](https://docs.anaconda.com/anaconda/install/windows), [Mac OS X](https://docs.anaconda.com/anaconda/install/mac-os), and [Linux](https://docs.anaconda.com/anaconda/install/linux). **If you are using Mac OS X or Linux, make sure to say `yes` to `Do you wish the installer to prepend the Anaconda install location to PATH` when asked.** 
 
-Once Anaconda is installed, open `Anaconda Prompt` (Windows) or a Terminal window (Mac OS X, Linux) and run the following command:
+* Once Anaconda is installed, open `Anaconda Prompt` (Windows) or a Terminal window (Mac OS X, Linux) and run the following command:
 ```
 pip install tellurium
 ```
 which will install tellurium as a package. 
 
-Anaconda comes with Spyder IDE. To run it, open `Anaconda Navigator` and launch Spyder IDE. To know more about `Anaconda Navigator`, refer to [Getting started with Navigator](https://docs.anaconda.com/anaconda/navigator/getting-started) and [Anaconda Navigator](https://docs.anaconda.com/anaconda/navigator/). You may also launch Spyder IDE by running `spyder` in `Anaconda Prompt` or a Terminal window.
+* Anaconda comes with Spyder IDE. To run it, open `Anaconda Navigator` and launch Spyder IDE. To know more about `Anaconda Navigator`, refer to [Getting started with Navigator](https://docs.anaconda.com/anaconda/navigator/getting-started) and [Anaconda Navigator](https://docs.anaconda.com/anaconda/navigator/). You may also launch Spyder IDE by running `spyder` in `Anaconda Prompt` or a Terminal window. If you have issue opening Spyder IDE, check .
+
+* That's it! Now you should be able to use Tellurium and assorted packages on Anaconda.
+
+# I tried to use Tellurium on Anaconda, but Spyder IDE crashes with `Segmentation fault (core dumped)`!
+
+
 
 # Are the Tellurium packages signed?
 
