@@ -64,10 +64,11 @@ which will install tellurium as a package.
 
 # I tried to use Tellurium on Anaconda, but Spyder IDE crashes with `Segmentation fault (core dumped)`!
 
-* Try installing `pyopengl` on Anaconda by running following command:
+* Try installing `pyopengl` on Anaconda by running the following command on `Anaconda Prompt` (Windows) or a Terminal window (Mac OS X, Linux):
 ```
 conda install pyopengl
 ```
+* Once installed, try to run Spyder IDE again.
 
 # Are the Tellurium packages signed?
 
