@@ -1,1 +1,7 @@
-#Building Tellurium Notebooks
+# Windows 
+
+# Mac OS X
+
+# Linux (RedHat)
+
+# Linux (Debian)
