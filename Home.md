@@ -4,7 +4,7 @@ This Wiki serves as a place where Tellurium developers can keep track of various
 
 Following information are available:
 
-[Coding Guidelines](https://github.com/sys-bio/tellurium/wiki/Coding-Guidlines)
+[Coding Guidelines](https://github.com/sys-bio/tellurium/wiki/Coding-Guidelines)
 
 [Basic Instructions on Release Cycles](https://github.com/sys-bio/tellurium/wiki/Release-Cycle)
 
