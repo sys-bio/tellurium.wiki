@@ -5,6 +5,7 @@ If you are starting to configure Tellurium Spyder or wish to update WinPython, c
 
 ## Setting Up
 
+WinPython comes with either full `Qt5` version or bare-bone `Zero` version for various Python distributions. `Zero` version is preferred because it is smaller and cleaner. We currently support Python 2.7 and 3.6 64-bit. Install corresponding WinPython installations. Copy `settings` folder to somewhere else and start installing packages listed under [Required Packages](https://github.com/sys-bio/tellurium/wiki/Building-Tellurium-Spyder/#required-packages) using `pip`. Once this is done, follow the instruction below for both Python 2.7 and 3.6 versions of WinPython.
 
 ### Manual Customizations
 
@@ -56,8 +57,11 @@ Following list the bare minimum number of packages required for Tellurium Spyder
 * `spyder-teimport`
 * `spyder-opensbml`
 
+### Building Binary Installers
+
+Now that packages are installed and manual customization are configured, let's build installers. Binary installers are built using [Inno Setup](http://www.jrsoftware.org/isinfo.php) with [ISSI](http://members.home.nl/albartus/inno/wf_njs.htm).
+
 ## Maintenance
 
-In many cases, updating WinPython version is not necessary. In such case, simply update packages you wish to update, build the installer and release.
+In many cases, updating WinPython version is not necessary. If you already set up WinPython, simply update packages you wish to update using `pip`, re-build the installer and release.
 
-To do so, use `WinPython Command Prompt` that comes with WinPython to install packages.
