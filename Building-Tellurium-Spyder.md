@@ -20,7 +20,7 @@ After adding specified packages, the following steps must be taken in either Win
 
 ### Required Packages
 
-Following list the bare minimum number of packages required for Tellurium Spyder. 
+Following lists the bare minimum number of packages required for Tellurium Spyder. 
 
 * `tellurium`
 * `libroadrunner`
