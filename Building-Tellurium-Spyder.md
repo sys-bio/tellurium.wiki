@@ -65,3 +65,6 @@ Now that packages are installed and manual customization are configured, let's b
 
 In many cases, updating WinPython version is not necessary. If you already set up WinPython, simply update packages you wish to update using `pip`, re-build the installer and release.
 
+## Uploading to SourceForge
+
+Check [this page](https://github.com/sys-bio/tellurium/wiki/Uploading-To-SourceForge) to upload installers to SourceForge website.
