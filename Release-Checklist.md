@@ -1,4 +1,3 @@
-# Release Checklist
 1. Increase version number from [VERSION.txt](https://github.com/sys-bio/tellurium/blob/develop/tellurium/VERSION.txt).
 1. Make sure documentation is up to date.
 1. Pull changes from `develop` branch to `master` branch.
