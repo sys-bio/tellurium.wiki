@@ -2,6 +2,8 @@
  * [Coding Guidelines](Coding-Guidelines)
  * [Release Cycle](Release-Cycle)
    * [Release Checklist](Release-Checklist)
+   * [Building Tellurium Notebooks](Building-Tellurium-Notebooks)
+   * [Uploading to SourceForge](Uploading-To-SourceForge)
  * [Building Binary Installers](Building-Binary-Installers)
    * [Building Tellurium Spyder](Building-Tellurium-Spyder)
  * [Building Binary Wheels](Building-Binary-Wheels)
