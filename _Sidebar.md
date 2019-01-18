@@ -3,6 +3,7 @@
  * [Release Cycle](Release-Cycle)
    * [Release Checklist](Release-Checklist)
  * [Building Binary Installers](Building-Binary-Installers)
+   * [Building Tellurium Spyder](Building-Tellurium-Spyder)
  * [Building Binary Wheels](Building-Binary-Wheels)
    * [Conda Packages](Conda-Packages)
    * [Notes On Building Packages](Notes-On-Building-Packages)
