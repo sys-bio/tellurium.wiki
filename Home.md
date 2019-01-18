@@ -6,10 +6,10 @@ Following information are available:
 
 [Coding Guidelines](https://github.com/sys-bio/tellurium/wiki/Coding-Guidlines)
 
-[Checklists](https://github.com/sys-bio/tellurium/wiki/Checklists)
+[Basic Instructions on Release Cycles](https://github.com/sys-bio/tellurium/wiki/Release-Cycle)
 
-[Packages](https://github.com/sys-bio/tellurium/wiki/Packages)
+[Building Binary Installers](https://github.com/sys-bio/tellurium/wiki/Building-Binary-Installers)
 
-[Required Customization](https://github.com/sys-bio/tellurium/wiki/Required-Customization)
+[Building Binary Wheels](https://github.com/sys-bio/tellurium/wiki/Building-Binary-Wheels)
 
 [FAQ](https://github.com/sys-bio/tellurium/wiki/FAQ)
