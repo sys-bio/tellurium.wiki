@@ -1,6 +1,7 @@
  * [Home](Home)
  * [Coding Guidelines](Coding-Guidelines)
  * [Release Cycle](Release-Cycle)
+   * [Release Checklist](Release-Checklist)
  * [Building Binary Installers](Building-Binary-Installers)
  * [Building Binary Wheels](Building-Binary-Wheels)
    * [Conda Packages](Conda-Packages)
