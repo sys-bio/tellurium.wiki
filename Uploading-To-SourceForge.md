@@ -1,4 +1,4 @@
-Binary installers for Tellurium Spyder and Tellurium Notebooks should be distributed through [SourceForge](https://sourceforge.net/projects/pytellurium/).
+Binary installers for Tellurium Spyder and Tellurium Notebook should be distributed through [SourceForge](https://sourceforge.net/projects/pytellurium/).
 
 ## On Windows
 
