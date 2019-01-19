@@ -59,7 +59,7 @@ Following lists the bare minimum number of packages required for Tellurium Spyde
 
 ### Building Binary Installers
 
-Now that packages are installed and manual customization are configured, let's build installers. Binary installers are built using [Inno Setup](http://www.jrsoftware.org/isinfo.php) with [ISSI](http://members.home.nl/albartus/inno/wf_njs.htm).
+Now that packages are installed and manual customization are configured, build binary installers using [Inno Setup](http://www.jrsoftware.org/isinfo.php) with [ISSI](http://members.home.nl/albartus/inno/wf_njs.htm). 
 
 ## Maintenance
 
