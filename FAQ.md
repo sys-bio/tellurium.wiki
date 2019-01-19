@@ -7,13 +7,13 @@
 
 ### Tellurium Spyder
 
-* [I tried to use Tellurium on Anaconda, but Spyder IDE crashes with Segmentation fault (core dumped)!](https://github.com/sys-bio/tellurium/wiki/FAQ#i-tried-to-use-tellurium-on-anaconda-but-spyder-ide-crashes-with-segmentation-fault-core-dumped)
 * [I would like to use Tellurium on Anaconda. What should I do?](https://github.com/sys-bio/tellurium/wiki/FAQ#i-would-like-to-use-tellurium-on-anaconda-what-should-i-do)
+* [I tried to use Tellurium on Anaconda, but Spyder IDE crashes with `Segmentation fault (core dumped)`!](https://github.com/sys-bio/tellurium/wiki/FAQ#i-tried-to-use-tellurium-on-anaconda-but-spyder-ide-crashes-with-segmentation-fault-core-dumped)
 * [I have a problem with the Tellurium Spyder IDE not covered here. What should I do?](https://github.com/sys-bio/tellurium/wiki/FAQ#i-have-a-problem-with-the-tellurium-spyder-ide-not-covered-here-what-should-i-do)
 
 ### Tellurium Notebook
 
-* [After installing Tellurium notebook a second time, I get a message saying "The Tellurium Python kernel failed to start. It may be missing or non-functional. Your Tellurium installation may be corrupt"](https://github.com/sys-bio/tellurium/wiki/FAQ#after-installing-tellurium-notebook-a-second-time-i-get-a-message-saying-the-tellurium-python-kernel-failed-to-start-it-may-be-missing-or-non-functional-your-tellurium-installation-may-be-corrupt)
+* [After installing Tellurium notebook a second time, I get a message saying `The Tellurium Python kernel failed to start. It may be missing or non-functional. Your Tellurium installation may be corrupt`](https://github.com/sys-bio/tellurium/wiki/FAQ#after-installing-tellurium-notebook-a-second-time-i-get-a-message-saying-the-tellurium-python-kernel-failed-to-start-it-may-be-missing-or-non-functional-your-tellurium-installation-may-be-corrupt)
 * [Can notebooks saved with the Tellurium notebook viewer be used with Jupyter?](https://github.com/sys-bio/tellurium/wiki/FAQ#can-notebooks-saved-with-the-tellurium-notebook-viewer-be-used-with-jupyter)
 * [How do I uninstall Tellurium notebook?](https://github.com/sys-bio/tellurium/wiki/FAQ#how-do-i-uninstall-tellurium-notebook)
 * [I have a problem with the Tellurium notebook viewer not covered here. What should I do?](https://github.com/sys-bio/tellurium/wiki/FAQ#i-have-a-problem-with-the-tellurium-notebook-viewer-not-covered-here-what-should-i-do)
