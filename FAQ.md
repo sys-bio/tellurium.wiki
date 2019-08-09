@@ -88,6 +88,11 @@ The windows version of Tellurium comes bundled with cobrapy already.
 
 * Once Anaconda is installed, open `Anaconda Prompt` (Windows) or a Terminal window (Mac OS X, Linux) and run the following command:
 ```
+conda install python=3.6.9
+```
+This will install Python 3.6, which is currently required for Tellurium. Finally, you can install Tellurium with the following command:
+
+```
 pip install tellurium
 ```
 which will install tellurium as a package. 
