@@ -57,6 +57,10 @@ Following lists the bare minimum number of packages required for Tellurium Spyde
 * `spyder-teimport`
 * `spyder-opensbml`
 
+### Quick and Dirty Setup
+
+Pretty much what is inside the Tellurium installation folder can be reused for releases. Simply copy the contents except the uninstaller executable to obtain a carbon copy of what was used to build the installer.
+
 ### Building Binary Installers
 
 Now that packages are installed and manual customization are configured, build binary installers using [Inno Setup](http://www.jrsoftware.org/isinfo.php) with [ISSI](http://members.home.nl/albartus/inno/wf_njs.htm). 
