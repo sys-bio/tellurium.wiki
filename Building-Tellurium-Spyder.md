@@ -22,6 +22,11 @@ After adding specified packages, the following steps must be taken in either Win
 
 Following lists the bare minimum number of packages required for Tellurium Spyder. 
 
+- [ ] `numpy`
+- [ ] `scipy`
+- [ ] `spyder`
+- [ ] `jupyter`
+- [ ] `ipywidgets`
 - [ ] `tellurium`
 - [ ] `libroadrunner`
 - [ ] `antimony`
@@ -34,15 +39,14 @@ Following lists the bare minimum number of packages required for Tellurium Spyde
 - [ ] `netplotlib`
 - [ ] `pySBOL`
 - [ ] `sbml2matlab`
-- [ ] `spyder`
-- [ ] `jupyter`
-- [ ] `ipywidgets`
 - [ ] `bioservices`
-- [ ] `numpy`
-- [ ] `scipy`
 - [ ] `sympy`
 - [ ] `matplotlib`
 - [ ] `pandas`
+- [ ] `scikit-learn`
+- [ ] `scikit-image`
+- [ ] `scikit-optimize`
+- [ ] `scikit-fuzzy`
 - [ ] `seaborn`
 - [ ] `bokeh`
 - [ ] `statsmodels`
@@ -53,6 +57,9 @@ Following lists the bare minimum number of packages required for Tellurium Spyde
 - [ ] `lmfit`
 - [ ] `cobra`
 - [ ] `biopython`
+- [ ] `tensorflow`
+- [ ] `Theano`
+- [ ] `twine`
 - [ ] `spyder-ratelaw`
 - [ ] `spyder-teimport`
 - [ ] `spyder-opensbml`
