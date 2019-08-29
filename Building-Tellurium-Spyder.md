@@ -21,8 +21,8 @@ After adding specified packages, the following steps must be taken in either Win
 
 Following lists the bare minimum number of packages required for Tellurium Spyder. 
 
-- [ ] `numpy`
-- [ ] `scipy`
+- [ ] `numpy` - use pre-built wheels from [here](https://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy)
+- [ ] `scipy` - use pre-built wheels from [here](https://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy)
 - [ ] `spyder`
 - [ ] `jupyter`
 - [ ] `ipywidgets`
