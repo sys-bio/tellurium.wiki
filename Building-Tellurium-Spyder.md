@@ -22,7 +22,7 @@ After adding specified packages, the following steps must be taken in either Win
 
 Following lists the bare minimum number of packages required for Tellurium Spyder. 
 
-* `tellurium`
+[ ] `tellurium`
 * `libroadrunner`
 * `antimony`
 * `rrplugins`
