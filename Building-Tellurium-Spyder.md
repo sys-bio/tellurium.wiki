@@ -12,11 +12,10 @@ WinPython comes with either full `Qt5` version or bare-bone `Zero` version for v
 After adding specified packages, the following steps must be taken in either Windows or Mac version of Tellurium to ensure compatibility.
 
 [Spyder](https://www.spyder-ide.org/) manual customization:
-* Contents of [spyder_mod](https://github.com/sys-bio/tellurium/tree/master/spyder_mod) should be placed accordingly. Splash image from [spyder/images](https://github.com/sys-bio/tellurium/tree/master/spyder_mod/Spyder%203.3.0/spyder/images) must be placed in `site-packages/spyder/images`. Also, some of the [txt files](https://github.com/sys-bio/tellurium) (i.e. VERSION.txt) should be in tellurium `site-packages` folder, and the distribution should also contain [tellurium-files](https://github.com/sys-bio/tellurium/tree/master/examples/tellurium-files).
-* Make sure that the example files from [rrPlugins](https://github.com/sys-bio/rrplugins/tree/master/examples/python) are also in the `tellurium-files` folder.
-* For import plugins, place following [plugins](https://github.com/sys-bio/spyderplugins) in `spyderplugins` folder.
-* For Network Viewer, get the latest release from [here](https://github.com/0u812/sbnw) and place files accordingly.
-* For Rate Law plugin, get the latest files from [here](https://github.com/sys-bio/Spyderplugin_ratelaws). Put `ratelawgui.py` and `ratelaw2_0_3.xml` in `spyderplugins/widgets`, `ratelaw.png` in `spyderplugins/images`, and `p_ratelaw.py` in `spyderplugins`.
+* Contents of [spyder_mod](https://github.com/sys-bio/tellurium/tree/master/spyder_mod) should be placed accordingly. Splash image from [spyder/images](https://github.com/sys-bio/tellurium/tree/master/spyder_mod/Spyder%203.3.0/spyder/images) must be placed in `site-packages/spyder/images`. These modifications to the Spyder source allow us to put customized splash images, default IPython console imports, and default code in the editor.
+* For import plugins, check out the following [page](https://github.com/sys-bio/spyder-teimport).
+* For opensbml plugins, check out the following [page](https://github.com/sys-bio/spyder-opensbml).
+* For rate law plugins, check out the following [page](https://github.com/sys-bio/spyder-ratelaw).
 
 ### Required Packages
 
