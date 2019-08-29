@@ -22,40 +22,40 @@ After adding specified packages, the following steps must be taken in either Win
 
 Following lists the bare minimum number of packages required for Tellurium Spyder. 
 
-[] `tellurium`
-* `libroadrunner`
-* `antimony`
-* `rrplugins`
-* `tesbml`
-* `tesedml`
-* `tenuml`
-* `tecombine`
-* `phrasedml`
-* `netplotlib`
-* `pySBOL`
-* `sbml2matlab`
-* `spyder`
-* `jupyter`
-* `ipywidgets`
-* `bioservices`
-* `numpy`
-* `scipy`
-* `sympy`
-* `matplotlib`
-* `pandas`
-* `seaborn`
-* `bokeh`
-* `statsmodels`
-* `plotly`
-* `control`
-* `simplesbml`
-* `matplotlib2tikz`
-* `lmfit`
-* `cobra`
-* `biopython`
-* `spyder-ratelaw`
-* `spyder-teimport`
-* `spyder-opensbml`
+- [ ] `tellurium`
+- [ ] `libroadrunner`
+- [ ] `antimony`
+- [ ] `rrplugins`
+- [ ] `tesbml`
+- [ ] `tesedml`
+- [ ] `tenuml`
+- [ ] `tecombine`
+- [ ] `phrasedml`
+- [ ] `netplotlib`
+- [ ] `pySBOL`
+- [ ] `sbml2matlab`
+- [ ] `spyder`
+- [ ] `jupyter`
+- [ ] `ipywidgets`
+- [ ] `bioservices`
+- [ ] `numpy`
+- [ ] `scipy`
+- [ ] `sympy`
+- [ ] `matplotlib`
+- [ ] `pandas`
+- [ ] `seaborn`
+- [ ] `bokeh`
+- [ ] `statsmodels`
+- [ ] `plotly`
+- [ ] `control`
+- [ ] `simplesbml`
+- [ ] `matplotlib2tikz`
+- [ ] `lmfit`
+- [ ] `cobra`
+- [ ] `biopython`
+- [ ] `spyder-ratelaw`
+- [ ] `spyder-teimport`
+- [ ] `spyder-opensbml`
 
 ### Quick and Dirty Setup
 
