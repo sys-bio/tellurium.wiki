@@ -19,4 +19,24 @@ username = ...
 password = ...
 ```
 
+## Uploading to test.pypi.org
+
+Before releasing the final version of your software, you can upload it to the PyPI testing site to verify that it works on different computers. To do this, first install `twine`:
+
+```bash
+/path/to/python -m pip install twine
+```
+
+Then, run the following command for each of your `.whl` files:
+
+```bash
+/path/to/python -m twine upload --repository staging /path/to/.whl
+```
+
+If this command is successful, your package should show up when you browse test.pypi.org. Finally, to install your test.pypi.org package:
+
+```bash
+/path/to/python  -m pip install --index-url https://test.pypi.org/simple --extra-index-url https://pypi.org/simple package==<version>
+```
+
 # NOW USING [THIS SHEET](https://docs.google.com/spreadsheets/d/1Ys8YgSPBoMtkoLDAsRZmJqB0Rq4Wh5qL8VzYKlltHaI/edit?usp=sharing)
