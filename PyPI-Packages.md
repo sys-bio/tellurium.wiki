@@ -127,6 +127,29 @@ libnuml requires that libsbml be built with namespaces enabled. You can build a 
 cmake -G"Your Generator" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/path/to/install/libnuml -DLIBSBML_LIBRARY=/path/to/libsbml-static.? -DLIBSBML_INCLUDE_DIR=/path/to/libsbml/include -DLIBSBML_STATIC=ON -DEXTRA_LIBS="xml2;bz2;z" -DWITH_CPP_NAMESPACE=ON -DWITH_PYTHON=ON -DPYTHON_EXECUTABLE=/path/to/python -DPYTHON_INCLUDE_DIR=/path/to/python/include -DPYTHON_USE_DYNAMIC_LOOKUP=ON -DSWIG_EXECUTABLE=/path/to/swig /path/to/src/NuML/libnuml
 ```
 
+libnuml requires a setup.py script because it does not come with one. You can use the following as a template (you may want to adjust the version number and list of authors):
+
+```python
+#! /usr/bin/env python
+
+from setuptools import setup
+
+setup(name='tenuml',
+      version='1.1.1.2',
+      description='Library for reading/writing data in COMBINE archives',
+      classifiers=[
+          'Intended Audience :: Science/Research',
+          'Operating System :: MacOS :: MacOS X',
+          'Operating System :: Microsoft :: Windows',
+          'Operating System :: POSIX',
+          'Programming Language :: C++',
+          ],
+      author='Frank Bergmann, Kyle Medley (packaging)',
+      url='https://github.com/NuML/NuML',
+      packages=['tenuml'],
+      package_data={'tenuml': ['*.so*','*.dylib*','*.pyd','lib*','*.dll']})
+```
+
 ## Building libsedml
 
 As with libnuml, libsbml namespaces must be enabled. Obtain the libsedml sources from https://github.com/fbergmann/libSEDML.
