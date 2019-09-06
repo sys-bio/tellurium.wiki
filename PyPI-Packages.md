@@ -105,4 +105,12 @@ setup(name             = "tesbml",
 )
 ```
 
+## Building Antimony
+
+First, check out the Antimony sources via SVN. Change to your source code directory and execute the following command:
+
+```bash
+svn checkout svn+ssh://o0u812@svn.code.sf.net/p/antimony/code/antimony antimony
+```
+
 # NOW USING [THIS SHEET](https://docs.google.com/spreadsheets/d/1Ys8YgSPBoMtkoLDAsRZmJqB0Rq4Wh5qL8VzYKlltHaI/edit?usp=sharing)
