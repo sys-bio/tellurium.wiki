@@ -223,4 +223,42 @@ Hold off on.
 "$CMAKE" "$CMAKE_GEN" $CMAKE_PLATFORM_FLAGS -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$ROOT/install/$INSTNAME -DPHRASEDML_ENABLE_XPATH_EVAL=ON -DLIBSBML_LIBRARY="$LIBSBML_STATIC" -DLIBSBML_INCLUDE_DIR="$LIBSBML_INCLUDE" -DBZIP_LIBRARY="$LIBBZIP2" -DICONV_LIBRARY="$LIBICONV" -DLIBXML2_LIBRARIES="$LIBXML2" -DLIBXML_LIBRARY="$LIBXML2" -DZDLL_LIBRARY="$ZLIB" -DEXTRA_LIBS="$LIBSBML_EXTRA_LIBS" -DLIBNUML_LIBRARY="$LIBNUML" -DLIBNUML_INCLUDE_DIR="$LIBNUML_INCLUDE" -DLIBSEDML_LIBRARY="$LIBSEDML" -DLIBSEDML_INCLUDE_DIR="/path/" -DWITH_PYTHON=ON -DPYTHON_EXECUTABLE=/path/to/python -DPYTHON_INCLUDE_DIR=/path/to/python/include -DPYTHON_LOCAL_INSTALL=ON -DPYTHON_SYSTEM_INSTALL=OFF -DSWIG_EXECUTABLE=/path/to/swig /path/to/src/phrasedml
 ```
 
+## Building libcombine
+
+[libcombine](https://github.com/sbmlteam/libCombine) requires the [zipper](https://github.com/fbergmann/zipper) library, which can be built using the following CMake flags:
+
+```bash
+cmake -G"Your Generator" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/path/to/install/zipper -DLIBZ_LIBRARY=/path/to/zlib -DLIBZ_INCLUDE_DIR=/path/to/zlib/include /path/to/src/zipper
+```
+
+libcombine also lacks a setup.py script. You can use the following:
+
+```python
+#! /usr/bin/env python
+
+from setuptools import setup
+
+setup(name='tecombine',
+      version='0.2.3.0',
+      description='A library for working with COMBINE archives',
+      classifiers=[
+          'Intended Audience :: Science/Research',
+          'Operating System :: MacOS :: MacOS X',
+          'Operating System :: Microsoft :: Windows',
+          'Operating System :: POSIX',
+          'Programming Language :: C++',
+          ],
+      author='Frank Bergmann, Kyle Medley (packaging)',
+      url='https://github.com/sbmlteam/libCombine',
+      packages=['tecombine'],
+      package_dir={'tecombine': 'libcombine'},
+      package_data={'tecombine': ['*.so*','*.dylib*','*.pyd','lib*','*.dll']})
+```
+
+You can use the following CMake flags for building libcombine:
+
+```
+"$CMAKE" "$CMAKE_GEN" $CMAKE_PLATFORM_FLAGS -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$ROOT/install/$INSTNAME -DLIBSBML_LIBRARY=$LIBSBML_STATIC -DLIBSBML_INCLUDE_DIR=$LIBSBML_INCLUDE -DEXTRA_LIBS="$LIBSBML_EXTRA_LIBS" -DZIPPER_LIBRARY=/path/to/zipper-library -DZIPPER_INCLUDE_DIR=/path/to/zipper/include -DLIBZ_LIBRARY=/path/to/zlib -DWITH_PYTHON=ON -DPYTHON_EXECUTABLE=/path/to/python -DPYTHON_INCLUDE_DIR=/path/to/python/include -DPYTHON_USE_DYNAMIC_LOOKUP=ON (except Windows) -DPYTHON_LIBRARY=/path/to/python-lib (Windows only) -DSWIG_EXECUTABLE=/path/to/swig -DWITH_CPP_NAMESPACE=ON /path/to/src/libCombine
+```
+
 # NOW USING [THIS SHEET](https://docs.google.com/spreadsheets/d/1Ys8YgSPBoMtkoLDAsRZmJqB0Rq4Wh5qL8VzYKlltHaI/edit?usp=sharing)
