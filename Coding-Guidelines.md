@@ -36,6 +36,6 @@ Read https://github.com/sys-bio/tellurium/tree/master/docs
 * **implement tests** for new things implemented
 
 ## documentation
-Read https://github.com/sys-bio/tellurium/tree/master/tellurium/tests
+Read https://github.com/sys-bio/tellurium/tree/master/docs
 * if you write a function/class/module it has to be documented (one sentence + description of input and output arguments)
 * use doc strings for documenting
