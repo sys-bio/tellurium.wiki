@@ -10,6 +10,7 @@
    * [Conda Packages](Conda-Packages)
    * [Notes On Building Packages](Notes-On-Building-Packages)
    * [PyPI-Packages](PyPI-Packages)
+ * [Updating the Documentation](Updating-the-Documentation)
  * [.tea Archive Specification](.tea-Archive-Specification)
  * [Cluster Configuration](Cluster-Configuration)
    * [Livy Instructions](Livy-Instructions)
