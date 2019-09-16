@@ -217,10 +217,10 @@ setup(name             = "tesedml",
 
 ## Building phrasedml
 
-Hold off on.
+After building libsbml, libnuml, and libsedml with namespaces enabled, you can build phrasedml. Please use the following CMake flags:
 
 ```
-"$CMAKE" "$CMAKE_GEN" $CMAKE_PLATFORM_FLAGS -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$ROOT/install/$INSTNAME -DPHRASEDML_ENABLE_XPATH_EVAL=ON -DLIBSBML_LIBRARY="$LIBSBML_STATIC" -DLIBSBML_INCLUDE_DIR="$LIBSBML_INCLUDE" -DBZIP_LIBRARY="$LIBBZIP2" -DICONV_LIBRARY="$LIBICONV" -DLIBXML2_LIBRARIES="$LIBXML2" -DLIBXML_LIBRARY="$LIBXML2" -DZDLL_LIBRARY="$ZLIB" -DEXTRA_LIBS="$LIBSBML_EXTRA_LIBS" -DLIBNUML_LIBRARY="$LIBNUML" -DLIBNUML_INCLUDE_DIR="$LIBNUML_INCLUDE" -DLIBSEDML_LIBRARY="$LIBSEDML" -DLIBSEDML_INCLUDE_DIR="/path/" -DWITH_PYTHON=ON -DPYTHON_EXECUTABLE=/path/to/python -DPYTHON_INCLUDE_DIR=/path/to/python/include -DPYTHON_LOCAL_INSTALL=ON -DPYTHON_SYSTEM_INSTALL=OFF -DSWIG_EXECUTABLE=/path/to/swig /path/to/src/phrasedml
+cmake -G"Your Generator" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/path/to/install/phrasedml -DPHRASEDML_ENABLE_XPATH_EVAL=ON -DLIBSBML_LIBRARY=/path/to/libsbml/lib/libsbml.static -DLIBSBML_INCLUDE_DIR=/path/to/libsbml/include -DBZIP_LIBRARY=/path/to/libbz2 -DICONV_LIBRARY=/path/to/libiconv (Windows only) -DLIBXML_LIBRARY=/path/to/libxml2/lib/libxml2.static -DZDLL_LIBRARY=/path/to/zlib/libz.static -DEXTRA_LIBS="bz2;z;xml2" (use full paths for Windows) -DLIBNUML_LIBRARY=/path/to/libnuml -DLIBNUML_INCLUDE_DIR=/path/to/libnuml/include -DLIBSEDML_LIBRARY=/path/to/libsedml/lib/libsedml.static -DLIBSEDML_INCLUDE_DIR=/path/to/libsedml/include -DWITH_PYTHON=ON -DPYTHON_EXECUTABLE=/path/to/python -DPYTHON_INCLUDE_DIR=/path/to/python/include -DPYTHON_LOCAL_INSTALL=ON -DPYTHON_SYSTEM_INSTALL=OFF -DSWIG_EXECUTABLE=/path/to/swig /path/to/src/phrasedml
 ```
 
 ## Building libcombine
