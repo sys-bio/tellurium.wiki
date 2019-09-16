@@ -269,4 +269,31 @@ You can use the following CMake flags for building rrplugins:
 cmake -G"Your Generator" -DCMAKE_INSTALL_PREFIX=/path/to/install/roadrunner -DCMAKE_BUILD_TYPE=Release -DTLP_DEPENDENCIES_PATH=/path/to/install//roadrunner -DBZ2_LIBRARY=/path/to/bzip2-library -DICONV_LIBRARY=/path/to/libiconv (Windows only) -DZLIB_LIBRARY=/path/to/zlib -DLIBXML2_LIBRARIES=/path/to/libxml2 -DLIBXML2_INCLUDE_DIR=/path/to/libxml2/include /path/to/src/rrplugins
 ```
 
+## Building sbml2matlab
+
+sbml2matlab is a script to convert SBML models into executable Matlab code for simulating them. The source code can be obtained [here](https://github.com/sys-bio/sbml2matlab). Please use the following CMake flags to build sbml2matlab:
+
+```bash
+cmake -G"Your Generator" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/path/to/install/sbml2matlab -DLIBSBML_PREFIX=/path/to/libsbml -DLIBSBML_STATIC_LIBRARY=/path/to/libsbml/lib/libsbml.static -DLIBSBML_INCLUDE_DIR=/path/to/libsbml/include -DWITH_LIBSBML_COMPRESSION=ON -DEXTRA_LIBS="bz2;z;xml2" (on Windows use full paths) -DSWIG_EXECUTABLE=/path/to/swig -DICONV_LIBRARY=/path/to/libiconv/lib/libiconv.static -DLIBXML_LIBRARY=/path/to/libxml/lib/libxml2.static -DZDLL_LIBRARY=/path/to/zlib/lib/libz.static -DBZIP_LIBRARY=/path/to/libbz2/lib/libbz2.static -DWITH_PYTHON=ON -DPYTHON_EXECUTABLE=/path/to/python -DPYTHON_INCLUDE_DIR=/path/to/python/include /path/to/src/sbml2matlab
+```
+
+Finally, sbml2matlab does not come with its own setup.py so one must be created. The following can be used as a template:
+
+```python
+#!/usr/bin/env python
+
+from setuptools import setup
+
+setup(name='sbml2matlab',
+      version='0.9.1',
+      description='An SBML to MATLAB translator',
+      author='Stanley Gu, Lucian Smith',
+      url='https://github.com/stanleygu/sbml2matlab',
+      packages=['sbml2matlab'],
+      package_data={
+          "sbml2matlab": ["_sbml2matlab.pyd", "*.dll", "*.txt",
+                          "*.lib", "*.so*", "*.dylib*"]
+      })
+```
+
 # NOW USING [THIS SHEET](https://docs.google.com/spreadsheets/d/1Ys8YgSPBoMtkoLDAsRZmJqB0Rq4Wh5qL8VzYKlltHaI/edit?usp=sharing)
