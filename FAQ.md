@@ -21,6 +21,7 @@
 ### Mac OS X
 
 * [I am a Mac user and I want Tellurium Spyder but it's not supported anymore!](https://github.com/sys-bio/tellurium/wiki/FAQ#i-am-a-mac-user-and-i-want-tellurium-spyder-but-its-not-supported-anymore)
+* [Importing Tellurium raises `AttributeError: dlsym: symbol not found`!]
 * [On Mac, after downloading Tellurium, I can't open it because it is from an unidentified developer.](https://github.com/sys-bio/tellurium/wiki/FAQ#on-mac-after-downloading-tellurium-i-cant-open-it-because-it-is-from-an-unidentified-developer)
 
 ### Misc.
@@ -132,3 +133,7 @@ conda install pyopengl
 ## A number of the simulation examples in the textbook "Systems Biology: Introduction to Pathway Modeling" no longer appear to work? What can I do?
 
 * There have been a number of API changes since the book's publication and this is what is causing the model scripts to fail. At present there are two options to fix this: 1) Install an older version of Tellurium that is compatible, eg 1.2 (https://sourceforge.net/projects/pytellurium/files/Tellurium-1.2/). 2) Wait for a new edition of the book in 2018, this will be compatible with the latest Tellurium edition. 
+
+## Importing Tellurium raises `AttributeError: dlsym: symbol not found`!
+
+* If you have installed libRoadRunner manually before, make sure that `DYLD_LIBRARY_PATH` environment variable is not pointing to the path to the old version of the library. To check, run `echo $DYLD_LIBRARY_PATH` in terminal. 
