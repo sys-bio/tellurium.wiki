@@ -21,7 +21,7 @@
 ### Mac OS X
 
 * [I am a Mac user and I want Tellurium Spyder but it's not supported anymore!](https://github.com/sys-bio/tellurium/wiki/FAQ#i-am-a-mac-user-and-i-want-tellurium-spyder-but-its-not-supported-anymore)
-* [Importing Tellurium raises `AttributeError: dlsym: symbol not found`!]
+* [Importing Tellurium raises `AttributeError: dlsym: symbol not found`!](https://github.com/sys-bio/tellurium/wiki/FAQ#importing-tellurium-raises-attributeerror-dlsym-symbol-not-found)
 * [On Mac, after downloading Tellurium, I can't open it because it is from an unidentified developer.](https://github.com/sys-bio/tellurium/wiki/FAQ#on-mac-after-downloading-tellurium-i-cant-open-it-because-it-is-from-an-unidentified-developer)
 
 ### Misc.
