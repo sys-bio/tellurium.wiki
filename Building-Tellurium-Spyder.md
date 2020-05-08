@@ -21,8 +21,8 @@ After adding specified packages, the following steps must be taken in either Win
 
 Following lists the bare minimum number of packages required for Tellurium Spyder. 
 
-- [ ] `numpy` - use pre-built wheels from [here](https://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy)
-- [ ] `scipy` - use pre-built wheels from [here](https://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy)
+- [ ] `numpy`
+- [ ] `scipy`
 - [ ] `spyder`
 - [ ] `jupyter`
 - [ ] `ipywidgets`
@@ -69,7 +69,7 @@ Pretty much what is inside the Tellurium installation folder can be reused for r
 
 ### Building Binary Installers
 
-Now that packages are installed and manual customization are configured, build binary installers using [Inno Setup](http://www.jrsoftware.org/isinfo.php) with [ISSI](http://members.home.nl/albartus/inno/wf_njs.htm). 
+Now that packages are installed and customized, build binary installers using [Inno Setup](http://www.jrsoftware.org/isinfo.php) with [ISSI](http://members.home.nl/albartus/inno/wf_njs.htm). 
 
 ## Maintenance
 
