@@ -21,47 +21,48 @@ After adding specified packages, the following steps must be taken in either Win
 
 Following lists the bare minimum number of packages required for Tellurium Spyder. 
 
-- [ ] `numpy`
-- [ ] `scipy`
-- [ ] `spyder`
-- [ ] `jupyter`
-- [ ] `ipywidgets`
-- [ ] `tellurium`
-- [ ] `libroadrunner`
 - [ ] `antimony`
-- [ ] `rrplugins`
-- [ ] `tesbml`
-- [ ] `tesedml`
-- [ ] `tenuml`
-- [ ] `tecombine`
-- [ ] `phrasedml`
-- [ ] `netplotlib`
-- [ ] `pySBOL`
-- [ ] `sbml2matlab`
-- [ ] `bioservices`
-- [ ] `sympy`
-- [ ] `matplotlib`
-- [ ] `pandas`
-- [ ] `scikit-learn`
-- [ ] `scikit-image`
-- [ ] `scikit-optimize`
-- [ ] `scikit-fuzzy`
-- [ ] `seaborn`
-- [ ] `bokeh`
-- [ ] `statsmodels`
-- [ ] `plotly`
-- [ ] `control`
-- [ ] `simplesbml`
-- [ ] `matplotlib2tikz`
-- [ ] `lmfit`
-- [ ] `cobra`
 - [ ] `biopython`
-- [ ] `tensorflow`
-- [ ] `Theano`
-- [ ] `twine`
+- [ ] `bioservices`
+- [ ] `bokeh`
+- [ ] `cobra`
+- [ ] `control`
+- [ ] `ipywidgets`
+- [ ] `jupyter`
+- [ ] `Keras`
+- [ ] `libroadrunner`
+- [ ] `lmfit`
+- [ ] `matplotlib`
+- [ ] `matplotlib2tikz`
+- [ ] `netplotlib`
+- [ ] `numpy`
+- [ ] `pandas`
+- [ ] `phrasedml`
+- [ ] `plotly`
+- [ ] `pySBOL`
+- [ ] `rrplugins`
+- [ ] `sbml2matlab`
+- [ ] `scikit-fuzzy`
+- [ ] `scikit-image`
+- [ ] `scikit-learn`
+- [ ] `scikit-optimize`
+- [ ] `scipy`
+- [ ] `seaborn`
+- [ ] `simplesbml`
+- [ ] `spyder`
+- [ ] `spyder-opensbml`
 - [ ] `spyder-ratelaw`
 - [ ] `spyder-teimport`
-- [ ] `spyder-opensbml`
+- [ ] `statsmodels`
+- [ ] `sympy`
+- [ ] `tecombine`
+- [ ] `tellurium`
+- [ ] `tensorflow`
+- [ ] `tenuml`
+- [ ] `tesbml`
+- [ ] `tesedml`
+- [ ] `Theano`
+
 
 ### Quick and Dirty Setup
 
