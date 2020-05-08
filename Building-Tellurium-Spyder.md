@@ -70,7 +70,7 @@ Pretty much what is inside the Tellurium installation folder can be reused for r
 
 ### Building Binary Installers
 
-Now that packages are installed and customized, build binary installers using [Inno Setup](http://www.jrsoftware.org/isinfo.php) with [ISSI](http://members.home.nl/albartus/inno/wf_njs.htm). 
+Now that packages are installed and customized, build binary installers using [Inno Setup](http://www.jrsoftware.org/isinfo.php) with [ISSI](http://members.home.nl/albartus/inno/wf_njs.htm). The .iss script is located [here](https://github.com/sys-bio/tellurium/tree/develop/installer/windows).
 
 ## Maintenance
 
