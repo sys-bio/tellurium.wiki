@@ -74,7 +74,7 @@ Once packages are installed and customized, build binary installers using [Inno 
 
 - **/settings**: Spyder settings folder
 - **/tellurium-examples**: Folder containing tellurium example files ([https://github.com/sys-bio/tellurium/tree/master/examples](https://github.com/sys-bio/tellurium/tree/master/examples))
-- **/TW-<Python Version>-win64-<Tellurium Version>**: Folder containing WinPython
+- **/TW-\<Python Version\>-win64-\<Tellurium Version\>**: Folder containing WinPython
 - **favicon.ico**: Installer icon
 - **installer_small_updated.bmp**: Image used in installer
 - **Tellurium_splash_installer_updated.bmp**: Image used in installer
