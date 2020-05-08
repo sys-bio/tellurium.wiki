@@ -70,7 +70,14 @@ Pretty much what is inside the Tellurium installation folder can be reused for r
 
 ### Building Binary Installers
 
-Now that packages are installed and customized, build binary installers using [Inno Setup](http://www.jrsoftware.org/isinfo.php) with [ISSI](http://members.home.nl/albartus/inno/wf_njs.htm). The .iss script is located [here](https://github.com/sys-bio/tellurium/tree/develop/installer/windows).
+Once packages are installed and customized, build binary installers using [Inno Setup](http://www.jrsoftware.org/isinfo.php) with [ISSI](http://members.home.nl/albartus/inno/wf_njs.htm). The .iss script is located [here](https://github.com/sys-bio/tellurium/tree/develop/installer/windows). The script looks for the following folders and files:
+
+- **/settings**: Spyder settings folder
+- **/tellurium-examples**: Folder containing tellurium example files ([https://github.com/sys-bio/tellurium/tree/master/examples](https://github.com/sys-bio/tellurium/tree/master/examples))
+- **/TW-<Python Version>-win64-<Tellurium Version>**: Folder containing WinPython
+- **favicon.ico**: Installer icon
+- **installer_small_updated.bmp**: Image used in installer
+- **Tellurium_splash_installer_updated.bmp**: Image used in installer
 
 ## Maintenance
 
