@@ -77,7 +77,12 @@ libSBML does not come with its own `setup.py` file, so you can create one manual
 ## and also available online as http://sbml.org/software/libsbml/license.html
 ##----------------------------------------------------------------------- -->*/
 
-from setuptools import setup
+from setuptools import setup, Distribution
+
+class BinaryDistribution(Distribution):
+    """Distribution which always forces a binary package with platform name"""
+    def has_ext_modules(foo):
+        return True
 
 setup(name             = "tesbml",
       version          = "5.18.0",
@@ -101,7 +106,8 @@ setup(name             = "tesbml",
       url              = "http://sbml.org",
       packages         = ["tesbml"],
       package_dir      = {'tesbml': 'libsbml'},
-      package_data     = {'tesbml': ['*.so*', '*.dll', '*.dylib*', '*.pyd']}
+      package_data     = {'tesbml': ['*.so*', '*.dll', '*.dylib*', '*.pyd']},
+      distclass=BinaryDistribution,
 )
 ```
 
@@ -132,7 +138,12 @@ libnuml requires a setup.py script because it does not come with one. You can us
 ```python
 #! /usr/bin/env python
 
-from setuptools import setup
+from setuptools import setup, Distribution
+
+class BinaryDistribution(Distribution):
+    """Distribution which always forces a binary package with platform name"""
+    def has_ext_modules(foo):
+        return True
 
 setup(name='tenuml',
       version='1.1.1.2',
@@ -148,7 +159,9 @@ setup(name='tenuml',
       url='https://github.com/NuML/NuML',
       packages=['tenuml'],
       package_dir= {'tenuml': 'libnuml'},
-      package_data={'tenuml': ['*.so*','*.dylib*','*.pyd','lib*','*.dll']})
+      package_data={'tenuml': ['*.so*','*.dylib*','*.pyd','lib*','*.dll']},
+      distclass=BinaryDistribution,
+)
 ```
 
 ## Building libsedml
@@ -190,7 +203,12 @@ As with libnuml, libsedml lacks a setup.py script. You can use the following:
 ## and also available online as http://sbml.org/software/libsedml/license.html
 ##----------------------------------------------------------------------- -->*/
 
-from setuptools import setup
+from setuptools import setup, Distribution
+
+class BinaryDistribution(Distribution):
+    """Distribution which always forces a binary package with platform name"""
+    def has_ext_modules(foo):
+        return True
 
 setup(name             = "tesedml",
       version          = "0.4.5.0",
@@ -211,7 +229,8 @@ setup(name             = "tesedml",
       url              = "http://sed-ml.org/",
       packages         = ["tesedml"],
       package_dir      = {'tesedml': 'libsedml'},
-      package_data     = {'tesedml': ['*.so*', '*.pyd', '*.dll', '*.dylib*']}
+      package_data     = {'tesedml': ['*.so*', '*.pyd', '*.dll', '*.dylib*']},
+      distclass=BinaryDistribution,
 )
 ```
 
@@ -236,7 +255,12 @@ libcombine also lacks a setup.py script. You can use the following:
 ```python
 #! /usr/bin/env python
 
-from setuptools import setup
+from setuptools import setup, Distribution
+
+class BinaryDistribution(Distribution):
+    """Distribution which always forces a binary package with platform name"""
+    def has_ext_modules(foo):
+        return True
 
 setup(name='tecombine',
       version='0.2.3.0',
@@ -252,7 +276,9 @@ setup(name='tecombine',
       url='https://github.com/sbmlteam/libCombine',
       packages=['tecombine'],
       package_dir={'tecombine': 'libcombine'},
-      package_data={'tecombine': ['*.so*','*.dylib*','*.pyd','lib*','*.dll']})
+      package_data={'tecombine': ['*.so*','*.dylib*','*.pyd','lib*','*.dll']},
+      distclass=BinaryDistribution,
+)
 ```
 
 You can use the following CMake flags for building libcombine:
@@ -282,7 +308,12 @@ Finally, sbml2matlab does not come with its own setup.py so one must be created.
 ```python
 #!/usr/bin/env python
 
-from setuptools import setup
+from setuptools import setup, Distribution
+
+class BinaryDistribution(Distribution):
+    """Distribution which always forces a binary package with platform name"""
+    def has_ext_modules(foo):
+        return True
 
 setup(name='sbml2matlab',
       version='0.9.1',
@@ -293,7 +324,9 @@ setup(name='sbml2matlab',
       package_data={
           "sbml2matlab": ["_sbml2matlab.pyd", "*.dll", "*.txt",
                           "*.lib", "*.so*", "*.dylib*"]
-      })
+      },
+      distclass=BinaryDistribution,
+)
 ```
 
 # NOW USING [THIS SHEET](https://docs.google.com/spreadsheets/d/1Ys8YgSPBoMtkoLDAsRZmJqB0Rq4Wh5qL8VzYKlltHaI/edit?usp=sharing)
