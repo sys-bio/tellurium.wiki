@@ -29,7 +29,6 @@ Following lists the bare minimum number of packages required for Tellurium Spyde
 - [ ] `control`
 - [ ] `ipywidgets`
 - [ ] `jupyter`
-- [ ] `Keras`
 - [ ] `libroadrunner`
 - [ ] `lmfit`
 - [ ] `matplotlib`
@@ -57,11 +56,9 @@ Following lists the bare minimum number of packages required for Tellurium Spyde
 - [ ] `sympy`
 - [ ] `tecombine`
 - [ ] `tellurium`
-- [ ] `tensorflow`
 - [ ] `tenuml`
 - [ ] `tesbml`
 - [ ] `tesedml`
-- [ ] `Theano`
 
 
 ### Quick and Dirty Setup
