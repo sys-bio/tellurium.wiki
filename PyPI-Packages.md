@@ -85,7 +85,7 @@ class BinaryDistribution(Distribution):
         return True
 
 setup(name             = "tesbml",
-      version          = "5.18.0",
+      version          = "5.18.1",
       description      = "LibSBML Python API",
       long_description = ("LibSBML is a library for reading, writing and "+
                           "manipulating the Systems Biology Markup Language "+
