@@ -29,6 +29,7 @@ Following lists the bare minimum number of packages required for Tellurium Spyde
 - [ ] `control`
 - [ ] `ipywidgets`
 - [ ] `jupyter`
+- [ ] `jupyterlab`
 - [ ] `libroadrunner`
 - [ ] `lmfit`
 - [ ] `matplotlib`
