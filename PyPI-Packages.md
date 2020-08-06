@@ -263,7 +263,7 @@ class BinaryDistribution(Distribution):
         return True
 
 setup(name='tecombine',
-      version='0.2.3.0',
+      version='0.2.7',
       description='A library for working with COMBINE archives',
       classifiers=[
           'Intended Audience :: Science/Research',
