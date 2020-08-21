@@ -1,43 +1,113 @@
-# Using PyPI
+# Overall process
 
-First, sign up for an account at pypi.org and test.pypi.org. Have one of the existing maintainers add you to the tellurium packages. Next, create the following `.pypirc` file in your home directory and substitute your own user name and password.
+When releasing a new version of tellurium, the following needs to be done:
+* Create a wheel file for tellurium.
+* Create wheel files for tellurium's dependencies that don't have one (roadrunner in particular).
+* Create wheel files for anything packaged with Spyder/Tellurium that doesn't have one.
+* Upload the wheel files to test.pypi.org for testing.
+* Upload the wheel files to pypi.org once they're confirmed to work.
+* Create a new Windows installer for Spyder/Tellurium.
 
-```
-[distutils]
-index-servers=
-    pypi
-    staging
+You'll need different wheel files, depending on the package/platform:
+* Anything that is pure python needs only one wheel file (like Tellurium itself).  It will have the name:
+    * tellurium-##.##.##-py3-none-any.whl
+* Anything that uses ctypes for the Python bindings (Antimony alone, for now) needs one wheel file for every platform (win, mac, linux):
+    * antimony-##.##.##-py3-none-win_amd64.whl
+    * antimony-##.##.##-py3-none-manylinux2010_x86_64.whl
+    * antimony-##.##.##-py3-none-macosx_10_9_x86_64.whl
+* Anything that uses Swig for the Python bindings (everything but Antimony) needs one wheel file for every platform *and* every version of Python.  Since we try to support the latest three versions of python (3.6, 3.7, and 3.8 in 2020), that means a total of nine (!) wheel files:
+    * libroadrunner-2.0.1-cp36-cp36m-win_amd64.whl
+    * libroadrunner-2.0.1-cp37-cp37m-win_amd64.whl
+    * libroadrunner-2.0.1-cp38-cp38-win_amd64.whl
+    * libroadrunner-2.0.1-cp36-cp36m-macosx_10_9_x86_64.whl
+    * libroadrunner-2.0.1-cp37-cp37m-macosx_10_9_x86_64.whl
+    * libroadrunner-2.0.1-cp38-cp38-macosx_10_9_x86_64.whl
+    * libroadrunner-2.0.1-cp36-cp36m-manylinux2010_x86_64.whl
+    * libroadrunner-2.0.1-cp37-cp37m-manylinux2010_x86_64.whl
+    * libroadrunner-2.0.1-cp38-cp38-manylinux2010_x86_64.whl
+* Pay particular attention to new versions of Python.  Many of the dependencies will not have been updated since the last release, but if there's a new version of Python available, you'll need new wheel files for anything using Swig.
 
-[staging]
-repository = https://test.pypi.org/legacy/
-username = ...
-password = ...
+### Special instructions for the Mac
+On a mac, you'll need to compile all the dependencies on an old version of MacOS.  Ideally, you'll use the version that numpy uses, which in 2020 is MacOS 10.9 (Mavericks).  See https://pypi.org/project/numpy/#files to check if this has changed.  One of the lab laptops has 10.9 on it, and can be used to build all the dependencies.
 
-[pypi]
-repository = https://upload.pypi.org/legacy/
-username = ...
-password = ...
-```
+However, tellurium depends on a different not-compiled-by-us package whose oldest MacOS version available is 10.10.  This means that to test your builds, you'll need to use something more recent.  The other lab mac laptop has the most recent MacOS (10.13 in 2020), so use that to test.
 
-## Uploading to test.pypi.org
+### Special instructions for Linux
+We have been creating wheel files using a Docker image for manylinux2010 or manylinux2014.  The 2014 version has a package manager, which means that you don't have to build things like bzip individually.  However, this turned out to be WAY to modern for nanohub (where we were running a workshop), so had to go back to 2010.  Hopefully you-in-the-future reading this will be able to use the later version.
 
-Before releasing the final version of your software, you can upload it to the PyPI testing site to verify that it works on different computers. To do this, first install `twine`:
+### Special instructions for Windows
+I have had no problems using the latest version of Visual Studio (2019) to build everything, and have been using cygwin to run Python and create and test the wheel files.  The one issue I had was when I tried to use the VS developer's console:  somehow, this made it insist that Python was 32-bit instead of 64-bit, and made installing wheel files impossible.  Other than that, everything was fairly straightforward.
+
+## Obtaining Python
+For anything with Swig, you'll need separate versions of Python for each version you want to support.  
+* On Linux, this probably just means you 'apt-get python3.6', then again for 3.7 and 3.8.  
+* On Windows or Mac, visit https://www.python.org/downloads/windows/ or https://www.python.org/downloads/mac-osx/, and find the latest version *with a downloadable installer* for each version of Python.  For example, for Python 3.6, the last version with downloadable files was 3.6.8, so just get that (even though 3.6.12 is technically available).  The same will presumably eventually be true of Python 3.7, etc.
+* For each version of Python you now have, install twine and wheel:
+    * ```python3x -m pip install twine wheel```
+
+## Building with CMake
+All Tellurium dependencies can be compiled with CMake, though some of them have slightly different ways of using it.  I have found that the following works reasonably efficiently:
+* Tell CMake to make the Python bindings (WITH_PYTHON to true, for most projects).
+* Set CMAKE_INSTALL_PREFIX to ../install-release-py36
+* Set PYTHON_EXECUTABLE, PYTHON_INCLUDE_DIR, and PYTHON_LIBRARY to the appropriate files/directories for Python 3.6
+* Run CMake and create the makefiles/VS files/whatever.
+* Create and install the dependency.
+* Go back and, in the same directory, set CMAKE_INSTALL_PREFIX to ../install-release-py37, and the three PYTHON_ variables to now point at Python 3.7
+* Re-run cmake and re-install.  This shouldn't have to recompile the whole library, just the python bindings.
+* Do the same for Python 3.8
+I usually use cmake-gui for this, and after filling in CMAKE_INSTALL_PREFIX, fill in the 'search' box with 'py', which nicely highlights the four variables I need to change for each.  (Note that you don't need to do this for Antimony, since it doesn't use Swig.)
+
+## Creating wheel files
+* Create a setup.py file as described below if one does not already exist.  Copy it into all three install directories (often install/bindings/python/)
+* Create an __init__.py file if one does not already exist.  Copy it into all three install directories (often install/bindings/python/LIBNAME/)
+* Run the following commands three times, once for each version of Python, from the corresponding install directory:
+    * ```python3x setup.py sdist bdist_wheel```
+    * ```mv dist/*whl /PATH/TO/COMMON/WHEEL/DIRECTORY```
+* Then, do the same for the other packages.
+
+NOTE:  The setup.py files described will create system-dependent *and* python-version-dependent wheel files.  For everything but Antimony, this is fine.  For Antimony, you'll need to rename the wheel file, something like:
+* ```mv antimony-1.12.0-cp36-cp36m-win_amd64.whl antimony-1.12.0-py3-none-win_amd64.whl```
+
+i.e. rename 'cp36-cp36m' to 'py3-none'.
+
+## Testing
+To test a newly-created wheel file, install it using
+* ```python -m pip install FILENAME.whl```
+
+After doing that, run python, make sure you can import the package, run any tests (if they exist), and check to see if the bindings are there.  As an example, for roadrunner, you can check the following:
+* ```import roadrunner as rr```
+* ```rr.__version__```
+* ```rr.runTests()```
+* ```rr.[TAB]```
+
+The last will (in many environments) display a list of all the functions/member variables for roadrunner.
+
+## Uploading wheel files to pypi
+
+First, sign up for an account at pypi.org and test.pypi.org. Have one of the existing maintainers add you to the tellurium packages. 
+
+Then, run the following command from the directory you've been saving your `.whl` files:
 
 ```bash
-/path/to/python -m pip install twine
+/path/to/any/python -m twine upload --repository testpypi *.whl
 ```
 
-Then, run the following command for each of your `.whl` files:
+(uploading a wheel file can be done with any version of Python.)
+
+If this command is successful, your package should show up when you browse test.pypi.org. To install your test.pypi.org package:
 
 ```bash
-/path/to/python -m twine upload --repository staging /path/to/.whl
+/path/to/python  -m pip install --upgrade --index-url https://test.pypi.org/simple PACKAGENAME
 ```
 
-If this command is successful, your package should show up when you browse test.pypi.org. Finally, to install your test.pypi.org package:
+After testing (preferentially on more than one machine/by multiple people) you can then upload the wheel files to pypi itself:
 
 ```bash
-/path/to/python  -m pip install --index-url https://test.pypi.org/simple --extra-index-url https://pypi.org/simple package==<version>
+/path/to/any/python -m twine upload *.whl
 ```
+
+
+# Instructions for building particular dependencies
 
 ## Building libsbml / tesbml
 
@@ -113,16 +183,22 @@ setup(name             = "tesbml",
 
 ## Building Antimony
 
-First, check out the Antimony sources via SVN. Change to your source code directory and execute the following command:
+First, clone the Antimony repository. Change to your source code directory and execute the following command:
 
 ```bash
-svn checkout https://svn.code.sf.net/p/antimony/code/antimony antimony
+git clone https://github.com/sys-bio/antimony.git
 ```
 
-Next, build Antimony with CMake using the following flags. You will need to specify the path to libSBML, which you built above.
+Next, build Antimony with CMake using the following flags. You will need to specify the path to libSBML, which you built above, as well as the paths to libsbml's dependencies:
 
 ```bash
 cmake -G"Your Generator" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/path/to/install/antimony -DWITH_SBML=ON -DWITH_STATIC_SBML=ON -DWITH_LIBSBML_LIBXML=ON -DWITH_PYTHON=ON -DLIBSBML_INSTALL_DIR="/path/to/libsbml" -DWITH_LIBSBML_COMPRESSION=ON -DPYTHON_EXECUTABLE="/path/to/python" -DPYTHON_INCLUDE_DIR="/path/to/python/include" -DPYTHON_LIBRARY="/path/to/python-lib" (Windows only) -DWITH_QTANTIMONY=OFF -DWITH_CELLML=OFF -DPYTHON_LOCAL_INSTALL=ON -DPYTHON_SYSTEM_INSTALL=OFF -DWITH_CONDA_BUILDER=OFF -DBZIP_LIBRARY="/path/to/bzip2" -DICONV_LIBRARY="/path/to/iconv" (Windows only) -DLIBXML_LIBRARY="/path/to/libxml2" -DZDLL_LIBRARY="/path/to/zlib" -DSWIG_EXECUTABLE=/path/to/swig /path/to/src/antimony
+```
+
+When you install antimony, it will come with a setup.py file in installdir/bindings/python/, which you can use to create the wheel file:
+
+```bash
+python 
 ```
 
 ## Building libnuml
@@ -328,5 +404,6 @@ setup(name='sbml2matlab',
       distclass=BinaryDistribution,
 )
 ```
+
 
 # NOW USING [THIS SHEET](https://docs.google.com/spreadsheets/d/1Ys8YgSPBoMtkoLDAsRZmJqB0Rq4Wh5qL8VzYKlltHaI/edit?usp=sharing)
