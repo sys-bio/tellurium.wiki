@@ -57,6 +57,18 @@ All Tellurium dependencies can be compiled with CMake, though some of them have 
 * Do the same for Python 3.8
 I usually use cmake-gui for this, and after filling in CMAKE_INSTALL_PREFIX, fill in the 'search' box with 'py', which nicely highlights the four variables I need to change for each.  (Note that you don't need to do this for Antimony, since it doesn't use Swig.)
 
+## Creating setup.py and __init__.py files
+Some of tellurium's dependencies come with these files and others do not.  Lucian is working to get these files included in future releases, but in the meantime, you'll want a setup.py file at install/bindings/python/setup.py (individual ones are below), and an __init__.py file at install/bindings/python/LIBRARY/__init__.py:
+
+```
+from .LIBRARY import *
+
+__version__ = 'VERSION'
+```
+
+where LIBRARY is the name of the library (libsbml, libnuml, etc.) and VERSION is the version string of that library.
+
+
 ## Creating wheel files
 * Create a setup.py file as described below if one does not already exist.  Copy it into all three install directories (often install/bindings/python/)
 * Create an __init__.py file if one does not already exist.  Copy it into all three install directories (often install/bindings/python/LIBNAME/)
@@ -116,7 +128,7 @@ Build libsbml by following the official libsbml instructions. When it comes time
 cmake -G"Visual Studio XX" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/path/to/install/libsbml -DLIBBZ_LIBRARY="BZLIP2-LIBRARY" -DLIBBZ_INCLUDE_DIR="/path/to/bzip2" -DLIBXML_LIBRARY="LIBXML2-LIBRARY" -DLIBXML_INCLUDE_DIR="/path/to/include/libxml2" -DLIBZ_LIBRARY="ZLIB-LIBRARY" -DLIBZ_INCLUDE_DIR="/path/to/include/zlib" -DENABLE_ARRAYS=ON -DENABLE_COMP=ON -DENABLE_DISTRIB=ON -DENABLE_DYN=ON -DENABLE_FBC=ON -DENABLE_GROUPS=ON -DENABLE_LAYOUT=ON -DENABLE_MULTI=OFF -DENABLE_QUAL=ON -DENABLE_RENDER=ON -DENABLE_REQUIREDELEMENTS=ON -DENABLE_SPATIAL=OFF -DWITH_CPP_NAMESPACE=OFF -DWITH_PYTHON=ON -DPYTHON_EXECUTABLE=/path/to/python -DPYTHON_INCLUDE_DIR=/path/to/python/include -DPYTHON_INSTALL_WITH_SETUP=ON -DPYTHON_USE_DYNAMIC_LOOKUP=ON (except Windows) -DSWIG_EXECUTABLE=/path/to/swig /path/to/src/libsbml
 ```
 
-libSBML does not come with its own `setup.py` file, so you can create one manually. Copy the following into `/path/to/install/libsbml/bindings/python`:
+libSBML does not come with its own `setup.py` or '__init__.py' files, so you can create them manually. Create the init file as above, and copy the following into `/path/to/install/libsbml/bindings/python/setup.py`:
 
 ```python
 ## @file    setup.py
@@ -195,11 +207,7 @@ Next, build Antimony with CMake using the following flags. You will need to spec
 cmake -G"Your Generator" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/path/to/install/antimony -DWITH_SBML=ON -DWITH_STATIC_SBML=ON -DWITH_LIBSBML_LIBXML=ON -DWITH_PYTHON=ON -DLIBSBML_INSTALL_DIR="/path/to/libsbml" -DWITH_LIBSBML_COMPRESSION=ON -DPYTHON_EXECUTABLE="/path/to/python" -DPYTHON_INCLUDE_DIR="/path/to/python/include" -DPYTHON_LIBRARY="/path/to/python-lib" (Windows only) -DWITH_QTANTIMONY=OFF -DWITH_CELLML=OFF -DPYTHON_LOCAL_INSTALL=ON -DPYTHON_SYSTEM_INSTALL=OFF -DWITH_CONDA_BUILDER=OFF -DBZIP_LIBRARY="/path/to/bzip2" -DICONV_LIBRARY="/path/to/iconv" (Windows only) -DLIBXML_LIBRARY="/path/to/libxml2" -DZDLL_LIBRARY="/path/to/zlib" -DSWIG_EXECUTABLE=/path/to/swig /path/to/src/antimony
 ```
 
-When you install antimony, it will come with a setup.py file in installdir/bindings/python/, which you can use to create the wheel file:
-
-```bash
-python 
-```
+When you install antimony, it will come with a setup.py file in installdir/bindings/python/, which you can use to create the wheel file, as above.  Don't forget to rename the file to have 'py3-none' in it, instead of 'cp36-cp36m' or whatever.
 
 ## Building libnuml
 
@@ -209,7 +217,7 @@ libnuml requires that libsbml be built with namespaces enabled. You can build a 
 cmake -G"Your Generator" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/path/to/install/libnuml -DLIBSBML_LIBRARY=/path/to/libsbml-static.? -DLIBSBML_INCLUDE_DIR=/path/to/libsbml/include -DLIBSBML_STATIC=ON -DEXTRA_LIBS="xml2;bz2;z" -DWITH_CPP_NAMESPACE=ON -DWITH_PYTHON=ON -DPYTHON_EXECUTABLE=/path/to/python -DPYTHON_INCLUDE_DIR=/path/to/python/include -DPYTHON_USE_DYNAMIC_LOOKUP=ON -DSWIG_EXECUTABLE=/path/to/swig /path/to/src/NuML/libnuml
 ```
 
-libnuml requires a setup.py script because it does not come with one. You can use the following as a template (you may want to adjust the version number and list of authors):
+libnuml requires an __init__.py file to be created (as above) as well as a setup.py script. You can use the following as a template (be sure to adjust the version number and list of authors):
 
 ```python
 #! /usr/bin/env python
@@ -248,7 +256,7 @@ As with libnuml, libsbml namespaces must be enabled. Obtain the libsedml sources
 cmake -G"Your Generator" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/path/to/install/libsedml -DLIBSBML_LIBRARY=/path/to/libsbml/libsbml-static.? -DLIBSBML_INCLUDE_DIR=/path/to/libsbml/include -DLIBSBML_STATIC=ON -DEXTRA_LIBS="xml2;bz2;z" -DWITH_CPP_NAMESPACE=ON -DWITH_PYTHON=ON -DPYTHON_EXECUTABLE=/path/to/python -DPYTHON_INCLUDE_DIR=/path/to/python/include -DPYTHON_USE_DYNAMIC_LOOKUP=ON (except Windows) -DLIBNUML_LIBRARY=/path/to/libnuml-static.? -DLIBNUML_INCLUDE_DIR=/path/to/libnuml/include -DPYTHON_LIBRARY="/path/to/python-lib" (Windows only) -DSWIG_EXECUTABLE=/path/to/swig /path/to/src/libsedml
 ```
 
-As with libnuml, libsedml lacks a setup.py script. You can use the following:
+As with libnuml, libsedml lacks an __init__.py file and setup.py script. Create the init file as above, and use the following for setup:
 
 ```python
 ## @file    setup.py
@@ -326,7 +334,7 @@ cmake -G"Your Generator" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/path
 cmake -G"Your Generator" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/path/to/install/zipper -DLIBZ_LIBRARY=/path/to/zlib -DLIBZ_INCLUDE_DIR=/path/to/zlib/include /path/to/src/zipper
 ```
 
-libcombine also lacks a setup.py script. You can use the following:
+libcombine also lacks an __init__.py and setup.py script. Create the init file as above, and use the following for setup.py:
 
 ```python
 #! /usr/bin/env python
@@ -379,7 +387,7 @@ sbml2matlab is a script to convert SBML models into executable Matlab code for s
 cmake -G"Your Generator" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/path/to/install/sbml2matlab -DLIBSBML_PREFIX=/path/to/libsbml -DLIBSBML_STATIC_LIBRARY=/path/to/libsbml/lib/libsbml.static -DLIBSBML_INCLUDE_DIR=/path/to/libsbml/include -DWITH_LIBSBML_COMPRESSION=ON -DEXTRA_LIBS="bz2;z;xml2" (on Windows use full paths) -DSWIG_EXECUTABLE=/path/to/swig -DICONV_LIBRARY=/path/to/libiconv/lib/libiconv.static -DLIBXML_LIBRARY=/path/to/libxml/lib/libxml2.static -DZDLL_LIBRARY=/path/to/zlib/lib/libz.static -DBZIP_LIBRARY=/path/to/libbz2/lib/libbz2.static -DWITH_PYTHON=ON -DPYTHON_EXECUTABLE=/path/to/python -DPYTHON_INCLUDE_DIR=/path/to/python/include /path/to/src/sbml2matlab
 ```
 
-Finally, sbml2matlab does not come with its own setup.py so one must be created. The following can be used as a template:
+Finally, sbml2matlab does not come with its own __init__.py or setup.py files.  Create the init file as above, and use the following as a template for setup.py:
 
 ```python
 #!/usr/bin/env python
@@ -395,7 +403,7 @@ setup(name='sbml2matlab',
       version='0.9.1',
       description='An SBML to MATLAB translator',
       author='Stanley Gu, Lucian Smith',
-      url='https://github.com/stanleygu/sbml2matlab',
+      url='https://github.com/sys-bio/sbml2matlab',
       packages=['sbml2matlab'],
       package_data={
           "sbml2matlab": ["_sbml2matlab.pyd", "*.dll", "*.txt",
