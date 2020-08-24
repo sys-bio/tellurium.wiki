@@ -33,7 +33,9 @@ On a mac, you'll need to compile all the dependencies on an old version of MacOS
 However, tellurium depends on a different not-compiled-by-us package whose oldest MacOS version available is 10.10.  This means that to test your builds, you'll need to use something more recent.  The other lab mac laptop has the most recent MacOS (10.13 in 2020), so use that to test.
 
 ### Special instructions for Linux
-We have been creating wheel files using a Docker image for manylinux2010 or manylinux2014.  The 2014 version has a package manager, which means that you don't have to build things like bzip individually.  However, this turned out to be WAY to modern for nanohub (where we were running a workshop), so had to go back to 2010.  Hopefully you-in-the-future reading this will be able to use the later version.
+We have been creating wheel files using a Docker image for manylinux2010 or manylinux2014.  The 2014 and 2010 version have the `yum` package manager, which means that you don't have to build things like bzip individually.  However, manylinux 2014 turned out to be WAY to modern for nanohub (where we were running a workshop), so had to go back to 2010.  Hopefully you-in-the-future reading this will be able to use the later version.
+
+For convenience, we have created a bunch of automated scripts for building under docker, which hopefully reduces some of the headache in the building process. See https://github.com/evilnose/rr_docker.
 
 ### Special instructions for Windows
 I have had no problems using the latest version of Visual Studio (2019) to build everything, and have been using cygwin to run Python and create and test the wheel files.  The one issue I had was when I tried to use the VS developer's console:  somehow, this made it insist that Python was 32-bit instead of 64-bit, and made installing wheel files impossible.  Other than that, everything was fairly straightforward.
