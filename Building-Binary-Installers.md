@@ -2,7 +2,6 @@ Tellurium has binary installers for two different frontends (Spyder IDE, Jupyter
 
 * Tellurium Spyder 
   * Windows
-  * Mac OS X (deprecated)
 * Tellurium Notebook
   * Windows
   * Mac OS X
