@@ -32,7 +32,7 @@ On a mac, you'll need to compile all the dependencies on an old version of MacOS
 
 However, tellurium depends on a different not-compiled-by-us package whose oldest MacOS version available is 10.10.  This means that to test your builds, you'll need to use something more recent.  The other lab mac laptop has the most recent MacOS (10.13 in 2020), so use that to test.
 
-Also, unlike other platforms, you need to turn on PYTHON_USE_DYNAMIC_LOOKUP in CMake for all libraries that use Swig.
+Also, unlike other platforms, you need to turn on PYTHON_USE_DYNAMIC_LOOKUP in CMake for tecombine, tenuml, tesbml, and tesedml.
 
 ### Special instructions for Linux
 We have been creating wheel files using a Docker image for manylinux2010 or manylinux2014.  The 2014 and 2010 version have the `yum` package manager, which means that you don't have to build things like bzip individually.  However, manylinux 2014 turned out to be WAY to modern for nanohub (where we were running a workshop), so had to go back to 2010.  Hopefully you-in-the-future reading this will be able to use the later version.
