@@ -11,26 +11,29 @@ When releasing a new version of tellurium, the following needs to be done:
 You'll need different wheel files, depending on the package/platform:
 * Anything that is pure python needs only one wheel file (like Tellurium itself).  It will have the name:
     * tellurium-##.##.##-py3-none-any.whl
-* Anything that uses ctypes for the Python bindings (Antimony alone, for now) needs one wheel file for every platform (win, mac, linux):
+* Anything that uses ctypes for the Python bindings (Antimony and the rrplugins, for now) needs one wheel file for every platform (win, mac, linux):
     * antimony-##.##.##-py3-none-win_amd64.whl
     * antimony-##.##.##-py3-none-manylinux2010_x86_64.whl
     * antimony-##.##.##-py3-none-macosx_10_9_x86_64.whl
-* Anything that uses Swig for the Python bindings (everything but Antimony) needs one wheel file for every platform *and* every version of Python.  Since we try to support the latest three versions of python (3.6, 3.7, and 3.8 in 2020), that means a total of nine (!) wheel files:
+* Anything that uses Swig for the Python bindings (everything but Antimony and rrplugins) needs one wheel file for every platform *and* every version of Python.  Since we are supporting the latest four versions of python (3.6, 3.7, 3.8, and 3.9 in 2021), that means a total of twelve (!) wheel files:
     * libroadrunner-2.0.1-cp36-cp36m-win_amd64.whl
     * libroadrunner-2.0.1-cp37-cp37m-win_amd64.whl
     * libroadrunner-2.0.1-cp38-cp38-win_amd64.whl
+    * libroadrunner-2.0.1-cp39-cp39-win_amd64.whl
     * libroadrunner-2.0.1-cp36-cp36m-macosx_10_9_x86_64.whl
     * libroadrunner-2.0.1-cp37-cp37m-macosx_10_9_x86_64.whl
     * libroadrunner-2.0.1-cp38-cp38-macosx_10_9_x86_64.whl
+    * libroadrunner-2.0.1-cp39-cp39-macosx_10_9_x86_64.whl
     * libroadrunner-2.0.1-cp36-cp36m-manylinux2010_x86_64.whl
     * libroadrunner-2.0.1-cp37-cp37m-manylinux2010_x86_64.whl
     * libroadrunner-2.0.1-cp38-cp38-manylinux2010_x86_64.whl
+    * libroadrunner-2.0.1-cp39-cp39-manylinux2010_x86_64.whl
 * Pay particular attention to new versions of Python.  Many of the dependencies will not have been updated since the last release, but if there's a new version of Python available, you'll need new wheel files for anything using Swig.
 
 ### Special instructions for the Mac
-On a mac, you'll need to compile all the dependencies on an old version of MacOS.  Ideally, you'll use the version that numpy uses, which in 2020 is MacOS 10.9 (Mavericks).  See https://pypi.org/project/numpy/#files to check if this has changed.  One of the lab laptops has 10.9 on it, and can be used to build all the dependencies.
+On a mac, you'll need to compile all the dependencies on an old version of MacOS.  Ideally, you'll use the earliest version that numpy uses, which in 2020 is MacOS 10.9 (Mavericks).  See https://pypi.org/project/numpy/#files to check if this has changed.  One of the lab laptops has 10.9 on it, and can be used to build all the dependencies.
 
-However, tellurium depends on a different not-compiled-by-us package whose oldest MacOS version available is 10.10.  This means that to test your builds, you'll need to use something more recent.  The other lab mac laptop has the most recent MacOS (10.13 in 2020), so use that to test.
+However, tellurium and rrplugins depend on matplotlib, which in turn depends on pillow, whose oldest MacOS version available is 10.10.  This means that to test your builds, you'll need to use something more recent.  The other lab mac laptop has the most recent MacOS (10.13 in 2020), so use that to test.
 
 Also, unlike other platforms, you need to turn on PYTHON_USE_DYNAMIC_LOOKUP in CMake for tecombine, tenuml, tesbml, and tesedml.
 
@@ -44,7 +47,7 @@ I have had no problems using the latest version of Visual Studio (2019) to build
 
 ## Obtaining Python
 For anything with Swig, you'll need separate versions of Python for each version you want to support.  
-* On Linux, this probably just means you 'apt-get python3.6', then again for 3.7 and 3.8.  
+* On Linux, this probably just means you 'apt-get python3.6', then again for 3.7, 3.8, and 3.9.  
 * On Windows or Mac, visit https://www.python.org/downloads/windows/ or https://www.python.org/downloads/mac-osx/, and find the latest version *with a downloadable installer* for each version of Python.  For example, for Python 3.6, the last version with downloadable files was 3.6.8, so just get that (even though 3.6.12 is technically available).  The same will presumably eventually be true of Python 3.7, etc.
 * For each version of Python you now have, install twine and wheel:
     * ```python3x -m pip install twine wheel```
@@ -81,10 +84,20 @@ where LIBRARY is the name of the library (libsbml, libnuml, etc.) and VERSION is
     * ```mv dist/*whl /PATH/TO/COMMON/WHEEL/DIRECTORY```
 * Then, do the same for the other packages.
 
-NOTE:  The setup.py files described will create system-dependent *and* python-version-dependent wheel files.  For everything but Antimony, this is fine.  For Antimony, you'll need to rename the wheel file, something like:
+NOTE:  The setup.py files described will create system-dependent *and* python-version-dependent wheel files.  For everything but Antimony and rrplugins, this is fine.  For Antimony, you'll need to rename the wheel file, something like:
 * ```mv antimony-1.12.0-cp36-cp36m-win_amd64.whl antimony-1.12.0-py3-none-win_amd64.whl```
 
-i.e. rename 'cp36-cp36m' to 'py3-none'.
+i.e. rename ```cp36-cp36m``` to ```py3-none```.
+
+### rrplugins
+
+The rrplugins package comes with the roadrunner source, and also comes with its own setup file: setup_rrplugins.py  Because it uses ctypes, you will only need to create one wheel file per operating system.  After you've created the roadrunner wheel and saved it elsewhere, for any version of Python, do the following:
+* ```cd [install_dir]```
+* ```rm -r -f dist\ build'```  [This is to remove the roadrunner files, just in case.]
+* ```python3x setup_rrplugins.py sdist bdist_wheel```
+* Rename the wheel file to have ```py3-none``` in it instead of the particular python version (i.e. ```cp36-cp36m```)
+* ```mv dist/*whl /PATH/TO/COMMON/WHEEL/DIRECTORY```
+
 
 ## Testing
 To test a newly-created wheel file, install it using
