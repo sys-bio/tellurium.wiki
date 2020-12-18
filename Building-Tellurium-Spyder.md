@@ -1,25 +1,25 @@
-Binary installer for Tellurium Spyder is only available for Windows. For all other OSs, it is encouraged to install Tellurium Notebook or install through `pip` on Anaconda distros.
+Binary installers for Tellurium Spyder are only available for Windows. For all other OSs, it is encouraged to install Tellurium Notebook or install through `pip` on Anaconda.
 
 Windows version of Tellurium Spyder utilizes [WinPython](https://winpython.github.io/). 
 If you are starting to configure Tellurium Spyder or wish to update WinPython, check [Setting Up](https://github.com/sys-bio/tellurium/wiki/Building-Tellurium-Spyder/#setting-up). If you are simply updating few packages, check [Maintenance](https://github.com/sys-bio/tellurium/wiki/Building-Tellurium-Spyder/#maintenance).
 
 ## Setting Up
 
-WinPython comes with either full `Qt5` version or bare-bone `Zero` version for various Python distributions. `Zero` version is preferred because it is smaller and cleaner. We currently support Python 2.7 and 3.6 64-bit. Install corresponding WinPython installations. Copy `settings` folder to somewhere else and start installing packages listed under [Required Packages](https://github.com/sys-bio/tellurium/wiki/Building-Tellurium-Spyder/#required-packages) using `pip`. Once this is done, follow the instruction below for both Python 2.7 and 3.6 versions of WinPython.
+WinPython comes with either full version or bare-bone `Dot` version for various Python distributions. `Dot` version is preferred because it is small and clean. We currently support Python 3.7 and 3.8 64-bit. Install corresponding WinPython installations. Copy `settings` folder to somewhere else and start installing packages listed under [Required Packages](https://github.com/sys-bio/tellurium/wiki/Building-Tellurium-Spyder/#required-packages) using `pip`. Once this is done, follow the instruction below for both Python 3.7 and 3.8 versions of WinPython.
 
 ### Manual Customizations
 
 After adding specified packages, the following steps must be taken in either Windows or Mac version of Tellurium to ensure compatibility.
 
 [Spyder](https://www.spyder-ide.org/) manual customization:
-* Contents of [spyder_mod](https://github.com/sys-bio/tellurium/tree/master/spyder_mod) should be placed accordingly. Splash image from [spyder/images](https://github.com/sys-bio/tellurium/tree/master/spyder_mod/Spyder%203.3.0/spyder/images) must be placed in `site-packages/spyder/images`. These modifications to the Spyder source allow us to put customized splash images, default IPython console imports, and default code in the editor. Make sure .pth files are placed under `site-packages`.
+* Contents of [spyder_mod](https://github.com/sys-bio/tellurium/tree/master/spyder_mod) should be placed accordingly. Splash image from [spyder/images](https://github.com/sys-bio/tellurium/tree/master/spyder_mod/Spyder%203.3.0/spyder/images) must be placed in `site-packages/spyder/images`. These modifications to the Spyder source allow us to put customized splash images, default IPython console imports, and default code in the editor.
 * For import plugins, check out the following [page](https://github.com/sys-bio/spyder-teimport).
 * For opensbml plugins, check out the following [page](https://github.com/sys-bio/spyder-opensbml).
 * For rate law plugins, check out the following [page](https://github.com/sys-bio/spyder-ratelaw).
 
 ### Required Packages
 
-Following lists the bare minimum number of packages required for Tellurium Spyder. 
+Following lists the packages we currently bundle with Tellurium Spyder. 
 
 - [ ] `antimony`
 - [ ] `biopython`
@@ -40,6 +40,10 @@ Following lists the bare minimum number of packages required for Tellurium Spyde
 - [ ] `phrasedml`
 - [ ] `plotly`
 - [ ] `pySBOL`
+- [ ] `python-libcombine`
+- [ ] `python-libnuml`
+- [ ] `python-libsbml`
+- [ ] `python-libsedml`
 - [ ] `rrplugins`
 - [ ] `sbml2matlab`
 - [ ] `scikit-fuzzy`
@@ -55,12 +59,7 @@ Following lists the bare minimum number of packages required for Tellurium Spyde
 - [ ] `spyder-teimport`
 - [ ] `statsmodels`
 - [ ] `sympy`
-- [ ] `tecombine`
 - [ ] `tellurium`
-- [ ] `tenuml`
-- [ ] `tesbml`
-- [ ] `tesedml`
-
 
 ### Quick and Dirty Setup
 
@@ -76,6 +75,10 @@ Once packages are installed and customized, build binary installers using [Inno 
 - `favicon.ico`: Installer icon
 - `installer_small_updated.bmp`: Image used in installer
 - `Tellurium_splash_installer_updated.bmp`: Image used in installer
+
+Make sure to bump the version by modifying this line:
+
+- `#define TelluriumVersion "2.3.3"`
 
 ## Maintenance
 
