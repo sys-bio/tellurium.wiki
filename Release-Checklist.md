@@ -6,3 +6,4 @@
 1. Build and upload binary installers to SourceForge. (see [Building Binary Installers](https://github.com/sys-bio/tellurium/wiki/Building-Binary-Installers))
 1. Update download links to binaries in README.md.
 1. Update tellurium homepage (http://tellurium.analogmachine.org/), i.e. links, versions, news, etc.
+1. Run the BioSimulators workflow at https://github.com/biosimulators/Biosimulators_tellurium/actions/workflows/ci.yml to update Tellurium in BioSimulators.
