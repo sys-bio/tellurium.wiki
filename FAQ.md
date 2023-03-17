@@ -85,18 +85,20 @@ The windows version of Tellurium comes bundled with cobrapy already.
 
 ## I would like to use Tellurium on Anaconda. What should I do?
 
-* Installing Tellurium on [Anaconda](https://www.anaconda.com/) is quite simple. First, install Anaconda for [Windows, Mac OS X, or Linux](https://www.anaconda.com/download/). Installation instructions are available for [Windows](https://docs.anaconda.com/anaconda/install/windows), [Mac OS X](https://docs.anaconda.com/anaconda/install/mac-os), and [Linux](https://docs.anaconda.com/anaconda/install/linux). **If you are using Mac OS X or Linux, make sure to enter `yes` to `Do you wish the installer to prepend the Anaconda install location to PATH?` if asked.** 
+* Installing Tellurium on [Anaconda](https://www.anaconda.com/) requires mixing conda packages with pip packages, but we have not run into issues with this recently.  First, install Anaconda for [Windows, Mac OS X, or Linux](https://www.anaconda.com/download/). Installation instructions are available for [Windows](https://docs.anaconda.com/anaconda/install/windows), [Mac OS X](https://docs.anaconda.com/anaconda/install/mac-os), and [Linux](https://docs.anaconda.com/anaconda/install/linux). **If you are using Mac OS X or Linux, make sure to enter `yes` to `Do you wish the installer to prepend the Anaconda install location to PATH?` if asked.** 
 
 * Once Anaconda is installed, open `Anaconda Prompt` (Windows) or a Terminal window (Mac OS X, Linux) and run the following command:
 ```
-conda install python=3.6.9
+conda install python
 ```
-This will install Python 3.6, which is currently required for Tellurium. Finally, you can install Tellurium with the following command:
+This will install Python, if it's not already installed. Finally, you can install Tellurium with the following command:
 
 ```
 pip install tellurium
 ```
 which will install tellurium as a package. 
+
+You may want to install tellurium (and its dependencies) as a separate conda environment; see [Managing Conda Environments](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html).
 
 * Anaconda comes with Spyder IDE. To run it, open `Anaconda Navigator` and launch Spyder IDE. To know more about `Anaconda Navigator`, refer to [Getting started with Navigator](https://docs.anaconda.com/anaconda/navigator/getting-started) and [Anaconda Navigator](https://docs.anaconda.com/anaconda/navigator/). You may also launch Spyder IDE by running `spyder` command in `Anaconda Prompt` or a Terminal window. **If you are having issue running Spyder IDE, check [this section](#i-tried-to-use-tellurium-on-anaconda-but-spyder-ide-crashes-with-segmentation-fault-core-dumped).**
 
@@ -110,13 +112,9 @@ conda install pyopengl
 ```
 * Once installed, try to run Spyder IDE again.
 
-## Are the Tellurium packages signed?
-
-* PyPI packages and Linux notebook releases are signed with Kyle Medley's GPG key: `9BE0E97B`
-
 ## Which SBML packages are supported?
 
-* Due to [an issue in libSEDML](https://github.com/fbergmann/libSEDML/issues/44), we currently build libSBML with legacy math. This precludes the Arrays, Multi, and Spatial packages. All other packages are available.
+* It is possible to create and simulate models with Hierarchical Model Composition (comp) and Distributions (distrib).  The packages Layout and Render do not affect simulations, but cannot be manipulated directly with Antimony (our model-creation language).  Flux Balance Constraint models (fbc) can be created and manipulated in Antimony, but cannot be simulated with roadrunner, our underlying simulator, so pysces (included but not created by us) is recommended for those models. All other packages are currently not supported.
 
 ## I have a problem with the Tellurium notebook viewer not covered here. What should I do?
 
